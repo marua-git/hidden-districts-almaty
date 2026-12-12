@@ -1,0 +1,6739 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-12T04:39:50Z",
+    "timestamp_areas_base": "2026-12-12T02:44:48Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 22735404,
+  "bounds": {
+    "minlat": 43.2437230,
+    "minlon": 76.8292482,
+    "maxlat": 43.2447170,
+    "maxlon": 76.8330854
+  },
+  "nodes": [
+    292229172,
+    14414979905,
+    14414979928,
+    14414979921,
+    14414979913,
+    3208211867,
+    14433051529,
+    243883410
+  ],
+  "geometry": [
+    { "lat": 43.2447170, "lon": 76.8330854 },
+    { "lat": 43.2446946, "lon": 76.8329962 },
+    { "lat": 43.2444841, "lon": 76.8321659 },
+    { "lat": 43.2443432, "lon": 76.8316000 },
+    { "lat": 43.2441279, "lon": 76.8307464 },
+    { "lat": 43.2440905, "lon": 76.8305979 },
+    { "lat": 43.2440242, "lon": 76.8303544 },
+    { "lat": 43.2437230, "lon": 76.8292482 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lanw",
+    "highway": "primary",
+    "int_ref": "AH5;AH60;E 40",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "ref": "KАZ06"
+  }
+},
+{
+  "type": "way",
+  "id": 26776116,
+  "bounds": {
+    "minlat": 43.2592242,
+    "minlon": 76.8878861,
+    "maxlat": 43.2598191,
+    "maxlon": 76.8897638
+  },
+  "nodes": [
+    293697813,
+    530287141,
+    1370372052
+  ],
+  "geometry": [
+    { "lat": 43.2592242, "lon": 76.8878861 },
+    { "lat": 43.2597414, "lon": 76.8894452 },
+    { "lat": 43.2598191, "lon": 76.8897638 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 26776124,
+  "bounds": {
+    "minlat": 43.2583300,
+    "minlon": 76.8840691,
+    "maxlat": 43.2588784,
+    "maxlon": 76.8859224
+  },
+  "nodes": [
+    260359419,
+    13957544487,
+    13957544488,
+    260359366
+  ],
+  "geometry": [
+    { "lat": 43.2588784, "lon": 76.8859224 },
+    { "lat": 43.2585172, "lon": 76.8847745 },
+    { "lat": 43.2584220, "lon": 76.8844502 },
+    { "lat": 43.2583300, "lon": 76.8840691 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 26776159,
+  "bounds": {
+    "minlat": 43.2586071,
+    "minlon": 76.8860816,
+    "maxlat": 43.2587528,
+    "maxlon": 76.8865109
+  },
+  "nodes": [
+    293697889,
+    2522869621
+  ],
+  "geometry": [
+    { "lat": 43.2586071, "lon": 76.8860816 },
+    { "lat": 43.2587528, "lon": 76.8865109 }
+  ],
+  "tags": {
+    "cutting": "yes",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "3",
+    "layer": "-1",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "ул. Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 27464064,
+  "bounds": {
+    "minlat": 43.2593361,
+    "minlon": 76.8872716,
+    "maxlat": 43.2594853,
+    "maxlon": 76.8877113
+  },
+  "nodes": [
+    293697844,
+    2522869624
+  ],
+  "geometry": [
+    { "lat": 43.2594853, "lon": 76.8877113 },
+    { "lat": 43.2593361, "lon": 76.8872716 }
+  ],
+  "tags": {
+    "cutting": "yes",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "3",
+    "layer": "-1",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 40943392,
+  "bounds": {
+    "minlat": 43.2695106,
+    "minlon": 76.9328618,
+    "maxlat": 43.2695624,
+    "maxlon": 76.9343979
+  },
+  "nodes": [
+    498719219,
+    9922795087,
+    13204376464,
+    254855245
+  ],
+  "geometry": [
+    { "lat": 43.2695106, "lon": 76.9328618 },
+    { "lat": 43.2695248, "lon": 76.9334415 },
+    { "lat": 43.2695421, "lon": 76.9340544 },
+    { "lat": 43.2695624, "lon": 76.9343979 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 40943530,
+  "bounds": {
+    "minlat": 43.2507652,
+    "minlon": 76.8518957,
+    "maxlat": 43.2508144,
+    "maxlon": 76.8528632
+  },
+  "nodes": [
+    498723843,
+    12795822345,
+    498723845,
+    260143802
+  ],
+  "geometry": [
+    { "lat": 43.2508017, "lon": 76.8518957 },
+    { "lat": 43.2507667, "lon": 76.8524650 },
+    { "lat": 43.2507652, "lon": 76.8525805 },
+    { "lat": 43.2508144, "lon": 76.8528632 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes:forward": "through|through|through;right|right"
+  }
+},
+{
+  "type": "way",
+  "id": 40943532,
+  "bounds": {
+    "minlat": 43.2508464,
+    "minlon": 76.8530128,
+    "maxlat": 43.2541205,
+    "maxlon": 76.8610681
+  },
+  "nodes": [
+    6501388621,
+    10282815552,
+    260143981,
+    662744641,
+    10170973715,
+    11883488183,
+    13824003712,
+    243878589,
+    530287126,
+    243878590,
+    4317890073,
+    243878591,
+    4317890075,
+    12698898262,
+    12698898263,
+    6202516632,
+    11821371588,
+    3375519698
+  ],
+  "geometry": [
+    { "lat": 43.2508464, "lon": 76.8530128 },
+    { "lat": 43.2508956, "lon": 76.8532018 },
+    { "lat": 43.2509976, "lon": 76.8535935 },
+    { "lat": 43.2511032, "lon": 76.8540123 },
+    { "lat": 43.2514814, "lon": 76.8553922 },
+    { "lat": 43.2517835, "lon": 76.8564943 },
+    { "lat": 43.2519418, "lon": 76.8570717 },
+    { "lat": 43.2520973, "lon": 76.8576390 },
+    { "lat": 43.2521616, "lon": 76.8578359 },
+    { "lat": 43.2523088, "lon": 76.8581725 },
+    { "lat": 43.2524259, "lon": 76.8584059 },
+    { "lat": 43.2526111, "lon": 76.8587642 },
+    { "lat": 43.2528410, "lon": 76.8591599 },
+    { "lat": 43.2528792, "lon": 76.8592289 },
+    { "lat": 43.2530412, "lon": 76.8594905 },
+    { "lat": 43.2533294, "lon": 76.8599376 },
+    { "lat": 43.2536576, "lon": 76.8604118 },
+    { "lat": 43.2541205, "lon": 76.8610681 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "trolley_wire": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 74461759,
+  "bounds": {
+    "minlat": 43.2691616,
+    "minlon": 76.9273466,
+    "maxlat": 43.2692352,
+    "maxlon": 76.9288411
+  },
+  "nodes": [
+    2261287625,
+    634245111
+  ],
+  "geometry": [
+    { "lat": 43.2692352, "lon": 76.9288411 },
+    { "lat": 43.2691616, "lon": 76.9273466 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 123065890,
+  "bounds": {
+    "minlat": 43.2594853,
+    "minlon": 76.8877113,
+    "maxlat": 43.2603209,
+    "maxlon": 76.8900125
+  },
+  "nodes": [
+    260359926,
+    293697844
+  ],
+  "geometry": [
+    { "lat": 43.2603209, "lon": 76.8900125 },
+    { "lat": 43.2594853, "lon": 76.8877113 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 123065893,
+  "bounds": {
+    "minlat": 43.2582383,
+    "minlon": 76.8834878,
+    "maxlat": 43.2583300,
+    "maxlon": 76.8840691
+  },
+  "nodes": [
+    260359366,
+    243878254,
+    2631725891
+  ],
+  "geometry": [
+    { "lat": 43.2583300, "lon": 76.8840691 },
+    { "lat": 43.2583263, "lon": 76.8840522 },
+    { "lat": 43.2582383, "lon": 76.8834878 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 123065894,
+  "bounds": {
+    "minlat": 43.2578116,
+    "minlon": 76.8837623,
+    "maxlat": 43.2586071,
+    "maxlon": 76.8860816
+  },
+  "nodes": [
+    243878578,
+    352737247,
+    293697889
+  ],
+  "geometry": [
+    { "lat": 43.2578116, "lon": 76.8837623 },
+    { "lat": 43.2580412, "lon": 76.8844291 },
+    { "lat": 43.2586071, "lon": 76.8860816 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 123066266,
+  "bounds": {
+    "minlat": 43.2705134,
+    "minlon": 76.9447897,
+    "maxlat": 43.2706383,
+    "maxlon": 76.9466410
+  },
+  "nodes": [
+    498715938,
+    1709527342,
+    11530177723,
+    254034269
+  ],
+  "geometry": [
+    { "lat": 43.2706383, "lon": 76.9466410 },
+    { "lat": 43.2706060, "lon": 76.9461782 },
+    { "lat": 43.2705399, "lon": 76.9452012 },
+    { "lat": 43.2705134, "lon": 76.9447897 }
+  ],
+  "tags": {
+    "bicycle": "permit",
+    "busway:right": "lane",
+    "cycleway:left": "no",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes:forward": "left|through;left|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 123856538,
+  "bounds": {
+    "minlat": 43.2692352,
+    "minlon": 76.9288411,
+    "maxlat": 43.2695106,
+    "maxlon": 76.9328618
+  },
+  "nodes": [
+    498719219,
+    2261287625
+  ],
+  "geometry": [
+    { "lat": 43.2695106, "lon": 76.9328618 },
+    { "lat": 43.2692352, "lon": 76.9288411 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "bridge": "yes",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxweight:signed": "no",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "start_date": "1963",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 125591264,
+  "bounds": {
+    "minlat": 43.2332104,
+    "minlon": 76.7975652,
+    "maxlat": 43.2340142,
+    "maxlon": 76.7999493
+  },
+  "nodes": [
+    260570310,
+    1955222986,
+    11072054205,
+    2821520037,
+    11072054230,
+    12235159965,
+    243884102
+  ],
+  "geometry": [
+    { "lat": 43.2332104, "lon": 76.7975652 },
+    { "lat": 43.2332845, "lon": 76.7978954 },
+    { "lat": 43.2334397, "lon": 76.7984676 },
+    { "lat": 43.2336276, "lon": 76.7990163 },
+    { "lat": 43.2338091, "lon": 76.7994761 },
+    { "lat": 43.2338512, "lon": 76.7995733 },
+    { "lat": 43.2340142, "lon": 76.7999493 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lanw",
+    "highway": "primary",
+    "int_ref": "AH5;AH60;E 40",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "ref": "KАZ06",
+    "smoothness": "intermediate",
+    "smoothness:date": "2019-05-04",
+    "source:smoothness": "https://travel.drom.ru/69126/",
+    "source:smoothness:2": "https://vse.kz/topic/490255-sostoianie-trass-kakovo-edinaia-tema-po-vsem-napr/page-167#entry34758944",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 171881541,
+  "bounds": {
+    "minlat": 43.2713327,
+    "minlon": 76.9558866,
+    "maxlat": 43.2714376,
+    "maxlon": 76.9571473
+  },
+  "nodes": [
+    295844214,
+    12088600010,
+    260541698
+  ],
+  "geometry": [
+    { "lat": 43.2713327, "lon": 76.9558866 },
+    { "lat": 43.2714257, "lon": 76.9569993 },
+    { "lat": 43.2714376, "lon": 76.9571473 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "alt_ref": "1",
+    "boundary": "administrative",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица 4 Ташкентская",
+    "surface": "asphalt",
+    "turn:lanes:forward": "through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 208320434,
+  "bounds": {
+    "minlat": 43.2707897,
+    "minlon": 76.9512094,
+    "maxlat": 43.2708841,
+    "maxlon": 76.9522106
+  },
+  "nodes": [
+    2186319346,
+    12297753512,
+    2186319266
+  ],
+  "geometry": [
+    { "lat": 43.2707897, "lon": 76.9512094 },
+    { "lat": 43.2708282, "lon": 76.9517183 },
+    { "lat": 43.2708841, "lon": 76.9522106 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "secondary",
+    "layer": "-1",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes",
+    "start_date": "2008",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 208320438,
+  "bounds": {
+    "minlat": 43.2704114,
+    "minlon": 76.9466920,
+    "maxlat": 43.2704756,
+    "maxlon": 76.9482307
+  },
+  "nodes": [
+    498715920,
+    2186319183,
+    2186433335
+  ],
+  "geometry": [
+    { "lat": 43.2704114, "lon": 76.9466920 },
+    { "lat": 43.2704580, "lon": 76.9479150 },
+    { "lat": 43.2704756, "lon": 76.9482307 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 208320441,
+  "bounds": {
+    "minlat": 43.2711319,
+    "minlon": 76.9543409,
+    "maxlat": 43.2713327,
+    "maxlon": 76.9558866
+  },
+  "nodes": [
+    2186319161,
+    2186319264,
+    295844214
+  ],
+  "geometry": [
+    { "lat": 43.2711319, "lon": 76.9543409 },
+    { "lat": 43.2712769, "lon": 76.9555517 },
+    { "lat": 43.2713327, "lon": 76.9558866 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 208320444,
+  "bounds": {
+    "minlat": 43.2706075,
+    "minlon": 76.9485338,
+    "maxlat": 43.2707632,
+    "maxlon": 76.9505946
+  },
+  "nodes": [
+    2186319105,
+    2186319228
+  ],
+  "geometry": [
+    { "lat": 43.2706075, "lon": 76.9485338 },
+    { "lat": 43.2707632, "lon": 76.9505946 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "motor_vehicle": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes:forward": "left|through;left|through"
+  }
+},
+{
+  "type": "way",
+  "id": 208320454,
+  "bounds": {
+    "minlat": 43.2708841,
+    "minlon": 76.9522106,
+    "maxlat": 43.2711319,
+    "maxlon": 76.9543409
+  },
+  "nodes": [
+    2186319266,
+    12297753513,
+    2186319161
+  ],
+  "geometry": [
+    { "lat": 43.2708841, "lon": 76.9522106 },
+    { "lat": 43.2710473, "lon": 76.9536243 },
+    { "lat": 43.2711319, "lon": 76.9543409 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "-1",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 208320456,
+  "bounds": {
+    "minlat": 43.2712643,
+    "minlon": 76.9546125,
+    "maxlat": 43.2713327,
+    "maxlon": 76.9558866
+  },
+  "nodes": [
+    295844214,
+    14139741951,
+    2186319298,
+    2186433224
+  ],
+  "geometry": [
+    { "lat": 43.2713327, "lon": 76.9558866 },
+    { "lat": 43.2713102, "lon": 76.9554186 },
+    { "lat": 43.2712988, "lon": 76.9551828 },
+    { "lat": 43.2712643, "lon": 76.9546125 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 208320460,
+  "bounds": {
+    "minlat": 43.2706383,
+    "minlon": 76.9466410,
+    "maxlat": 43.2707051,
+    "maxlon": 76.9485077
+  },
+  "nodes": [
+    2186319283,
+    12297753489,
+    2186319226,
+    498715938
+  ],
+  "geometry": [
+    { "lat": 43.2707051, "lon": 76.9485077 },
+    { "lat": 43.2706651, "lon": 76.9479753 },
+    { "lat": 43.2706485, "lon": 76.9475623 },
+    { "lat": 43.2706383, "lon": 76.9466410 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 208320475,
+  "bounds": {
+    "minlat": 43.2707051,
+    "minlon": 76.9485077,
+    "maxlat": 43.2708806,
+    "maxlon": 76.9506902
+  },
+  "nodes": [
+    2186319320,
+    12297753473,
+    2186319283
+  ],
+  "geometry": [
+    { "lat": 43.2708806, "lon": 76.9506902 },
+    { "lat": 43.2708649, "lon": 76.9505707 },
+    { "lat": 43.2707051, "lon": 76.9485077 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "motor_vehicle": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 214215482,
+  "bounds": {
+    "minlat": 43.2580196,
+    "minlon": 76.8703661,
+    "maxlat": 43.2583521,
+    "maxlon": 76.8795746
+  },
+  "nodes": [
+    250878142,
+    1201869741,
+    14462706560,
+    13957544483,
+    260544280,
+    6202516635,
+    243878847,
+    6202516634,
+    10751763763
+  ],
+  "geometry": [
+    { "lat": 43.2580196, "lon": 76.8795746 },
+    { "lat": 43.2580568, "lon": 76.8784287 },
+    { "lat": 43.2580597, "lon": 76.8783506 },
+    { "lat": 43.2580849, "lon": 76.8776805 },
+    { "lat": 43.2581821, "lon": 76.8752107 },
+    { "lat": 43.2583413, "lon": 76.8720267 },
+    { "lat": 43.2583521, "lon": 76.8714843 },
+    { "lat": 43.2583196, "lon": 76.8707962 },
+    { "lat": 43.2582729, "lon": 76.8703661 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 216580780,
+  "bounds": {
+    "minlat": 43.2598191,
+    "minlon": 76.8897638,
+    "maxlat": 43.2634735,
+    "maxlon": 76.9000045
+  },
+  "nodes": [
+    1370372052,
+    2187766861,
+    6505772603,
+    260544838,
+    6505772585,
+    260544827,
+    2259716346,
+    11380817872,
+    2259715725,
+    11840828096,
+    260544823,
+    12600085046,
+    2259716082,
+    11840828093,
+    2259716396,
+    14433292509,
+    11083070460,
+    11539193890,
+    8169571611,
+    2259715888
+  ],
+  "geometry": [
+    { "lat": 43.2598191, "lon": 76.8897638 },
+    { "lat": 43.2599666, "lon": 76.8902411 },
+    { "lat": 43.2604116, "lon": 76.8915027 },
+    { "lat": 43.2604764, "lon": 76.8916782 },
+    { "lat": 43.2610039, "lon": 76.8930891 },
+    { "lat": 43.2611337, "lon": 76.8934361 },
+    { "lat": 43.2615030, "lon": 76.8944290 },
+    { "lat": 43.2616037, "lon": 76.8947112 },
+    { "lat": 43.2620787, "lon": 76.8960427 },
+    { "lat": 43.2626436, "lon": 76.8977080 },
+    { "lat": 43.2626625, "lon": 76.8977636 },
+    { "lat": 43.2626719, "lon": 76.8977917 },
+    { "lat": 43.2627683, "lon": 76.8980807 },
+    { "lat": 43.2628560, "lon": 76.8983194 },
+    { "lat": 43.2630365, "lon": 76.8988208 },
+    { "lat": 43.2631294, "lon": 76.8990915 },
+    { "lat": 43.2631984, "lon": 76.8993053 },
+    { "lat": 43.2632207, "lon": 76.8993658 },
+    { "lat": 43.2632617, "lon": 76.8994768 },
+    { "lat": 43.2634735, "lon": 76.9000045 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 216580796,
+  "bounds": {
+    "minlat": 43.2665820,
+    "minlon": 76.9121596,
+    "maxlat": 43.2666283,
+    "maxlon": 76.9122932
+  },
+  "nodes": [
+    2259715748,
+    2259716260
+  ],
+  "geometry": [
+    { "lat": 43.2666283, "lon": 76.9122932 },
+    { "lat": 43.2665820, "lon": 76.9121596 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "8",
+    "lanes:backward": "4",
+    "lanes:forward": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 216580806,
+  "bounds": {
+    "minlat": 43.2668000,
+    "minlon": 76.9127887,
+    "maxlat": 43.2675278,
+    "maxlon": 76.9149430
+  },
+  "nodes": [
+    2259716181,
+    2267608934,
+    2259716028,
+    2259716398,
+    10935764686,
+    2259716259,
+    2259715723
+  ],
+  "geometry": [
+    { "lat": 43.2675278, "lon": 76.9149430 },
+    { "lat": 43.2674389, "lon": 76.9144763 },
+    { "lat": 43.2673525, "lon": 76.9141655 },
+    { "lat": 43.2673186, "lon": 76.9140518 },
+    { "lat": 43.2670777, "lon": 76.9134140 },
+    { "lat": 43.2669313, "lon": 76.9130572 },
+    { "lat": 43.2668000, "lon": 76.9127887 }
+  ],
+  "tags": {
+    "alt_ref": "1",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 216580809,
+  "bounds": {
+    "minlat": 43.2663498,
+    "minlon": 76.9114814,
+    "maxlat": 43.2664593,
+    "maxlon": 76.9118054
+  },
+  "nodes": [
+    13660628191,
+    2259716010
+  ],
+  "geometry": [
+    { "lat": 43.2664593, "lon": 76.9118054 },
+    { "lat": 43.2663498, "lon": 76.9114814 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "8",
+    "lanes:backward": "4",
+    "lanes:forward": "4",
+    "layer": "1",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 216580811,
+  "bounds": {
+    "minlat": 43.2666283,
+    "minlon": 76.9122932,
+    "maxlat": 43.2668000,
+    "maxlon": 76.9127887
+  },
+  "nodes": [
+    2259715723,
+    2259715748
+  ],
+  "geometry": [
+    { "lat": 43.2668000, "lon": 76.9127887 },
+    { "lat": 43.2666283, "lon": 76.9122932 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "8",
+    "lanes:backward": "4",
+    "lanes:forward": "4",
+    "layer": "1",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 216580816,
+  "bounds": {
+    "minlat": 43.2655211,
+    "minlon": 76.9078219,
+    "maxlat": 43.2660740,
+    "maxlon": 76.9105115
+  },
+  "nodes": [
+    2259715922,
+    13582393514,
+    2259716035,
+    13582393516
+  ],
+  "geometry": [
+    { "lat": 43.2660740, "lon": 76.9105115 },
+    { "lat": 43.2660283, "lon": 76.9102493 },
+    { "lat": 43.2656665, "lon": 76.9084619 },
+    { "lat": 43.2655211, "lon": 76.9078219 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 226833509,
+  "bounds": {
+    "minlat": 43.2707981,
+    "minlon": 76.9481867,
+    "maxlat": 43.2709272,
+    "maxlon": 76.9498772
+  },
+  "nodes": [
+    2186319288,
+    13992737550,
+    2186433255
+  ],
+  "geometry": [
+    { "lat": 43.2709272, "lon": 76.9498772 },
+    { "lat": 43.2708477, "lon": 76.9488362 },
+    { "lat": 43.2707981, "lon": 76.9481867 }
+  ],
+  "tags": {
+    "bicycle": "permit",
+    "busway:right": "lane",
+    "cycleway:left": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes",
+    "turn:lanes:forward": "through|through|right"
+  }
+},
+{
+  "type": "way",
+  "id": 226834246,
+  "bounds": {
+    "minlat": 43.2703674,
+    "minlon": 76.9426333,
+    "maxlat": 43.2705134,
+    "maxlon": 76.9447897
+  },
+  "nodes": [
+    254034269,
+    11380776936,
+    12093245495,
+    260143796,
+    12093245497,
+    260554352
+  ],
+  "geometry": [
+    { "lat": 43.2705134, "lon": 76.9447897 },
+    { "lat": 43.2704489, "lon": 76.9438375 },
+    { "lat": 43.2704026, "lon": 76.9431738 },
+    { "lat": 43.2703937, "lon": 76.9430221 },
+    { "lat": 43.2703830, "lon": 76.9428643 },
+    { "lat": 43.2703674, "lon": 76.9426333 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed:type": "KZ:urban",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes:forward": "through;left|through|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 226834247,
+  "bounds": {
+    "minlat": 43.2703371,
+    "minlon": 76.9457186,
+    "maxlat": 43.2704114,
+    "maxlon": 76.9466920
+  },
+  "nodes": [
+    2618249905,
+    1709527341,
+    498715920
+  ],
+  "geometry": [
+    { "lat": 43.2703371, "lon": 76.9457186 },
+    { "lat": 43.2704010, "lon": 76.9465554 },
+    { "lat": 43.2704114, "lon": 76.9466920 }
+  ],
+  "tags": {
+    "cycleway:left": "no",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 227962953,
+  "bounds": {
+    "minlat": 43.2696652,
+    "minlon": 76.9337007,
+    "maxlat": 43.2697210,
+    "maxlon": 76.9343800
+  },
+  "nodes": [
+    5000827769,
+    1379778688
+  ],
+  "geometry": [
+    { "lat": 43.2697210, "lon": 76.9343800 },
+    { "lat": 43.2696652, "lon": 76.9337007 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 227962954,
+  "bounds": {
+    "minlat": 43.2707632,
+    "minlon": 76.9505946,
+    "maxlat": 43.2707897,
+    "maxlon": 76.9512094
+  },
+  "nodes": [
+    2186319228,
+    2186319346
+  ],
+  "geometry": [
+    { "lat": 43.2707632, "lon": 76.9505946 },
+    { "lat": 43.2707897, "lon": 76.9512094 }
+  ],
+  "tags": {
+    "bicycle": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "-1",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 228021063,
+  "bounds": {
+    "minlat": 43.2695106,
+    "minlon": 76.9328618,
+    "maxlat": 43.2696652,
+    "maxlon": 76.9337007
+  },
+  "nodes": [
+    1379778688,
+    498719219
+  ],
+  "geometry": [
+    { "lat": 43.2696652, "lon": 76.9337007 },
+    { "lat": 43.2695106, "lon": 76.9328618 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 228021064,
+  "bounds": {
+    "minlat": 43.2697210,
+    "minlon": 76.9343800,
+    "maxlat": 43.2698655,
+    "maxlon": 76.9361661
+  },
+  "nodes": [
+    490913794,
+    13208911296,
+    12235832194,
+    5000827769
+  ],
+  "geometry": [
+    { "lat": 43.2698655, "lon": 76.9361661 },
+    { "lat": 43.2698563, "lon": 76.9360343 },
+    { "lat": 43.2697284, "lon": 76.9345013 },
+    { "lat": 43.2697210, "lon": 76.9343800 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "5",
+    "lanes:forward": "5",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes:forward": "left|through;left|through|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 228021065,
+  "bounds": {
+    "minlat": 43.2696581,
+    "minlon": 76.9363720,
+    "maxlat": 43.2697638,
+    "maxlon": 76.9378273
+  },
+  "nodes": [
+    13230020084,
+    12235832371,
+    259988501
+  ],
+  "geometry": [
+    { "lat": 43.2696581, "lon": 76.9363720 },
+    { "lat": 43.2697476, "lon": 76.9376049 },
+    { "lat": 43.2697638, "lon": 76.9378273 }
+  ],
+  "tags": {
+    "alt_ref": "1",
+    "bicycle": "yes",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "4",
+    "lanes:forward": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "through;left|through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 228471320,
+  "bounds": {
+    "minlat": 43.2714376,
+    "minlon": 76.9571473,
+    "maxlat": 43.2715304,
+    "maxlon": 76.9583985
+  },
+  "nodes": [
+    260541698,
+    11187625064,
+    14139741942,
+    27519047
+  ],
+  "geometry": [
+    { "lat": 43.2714376, "lon": 76.9571473 },
+    { "lat": 43.2714496, "lon": 76.9572964 },
+    { "lat": 43.2714655, "lon": 76.9575135 },
+    { "lat": 43.2715304, "lon": 76.9583985 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица 4 Ташкентская",
+    "old_ref": "A 6",
+    "ref": "A-351",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "yes",
+    "surface": "asphalt",
+    "turn:lanes:backward": "through|through;right",
+    "turn:lanes:forward": "through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 228944246,
+  "bounds": {
+    "minlat": 43.2697638,
+    "minlon": 76.9378273,
+    "maxlat": 43.2698874,
+    "maxlon": 76.9396061
+  },
+  "nodes": [
+    259988501,
+    12235832373,
+    6583566182,
+    9922795088,
+    259984553
+  ],
+  "geometry": [
+    { "lat": 43.2697638, "lon": 76.9378273 },
+    { "lat": 43.2697776, "lon": 76.9380204 },
+    { "lat": 43.2698243, "lon": 76.9386717 },
+    { "lat": 43.2698663, "lon": 76.9392938 },
+    { "lat": 43.2698874, "lon": 76.9396061 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "4",
+    "lanes:forward": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes:forward": "through;left|through|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 229184574,
+  "bounds": {
+    "minlat": 43.2490435,
+    "minlon": 76.8452361,
+    "maxlat": 43.2493366,
+    "maxlon": 76.8461863
+  },
+  "nodes": [
+    4030313804,
+    10282815548,
+    243878888,
+    2586949032
+  ],
+  "geometry": [
+    { "lat": 43.2490435, "lon": 76.8452361 },
+    { "lat": 43.2491661, "lon": 76.8455847 },
+    { "lat": 43.2492285, "lon": 76.8458242 },
+    { "lat": 43.2493366, "lon": 76.8461863 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 229864553,
+  "bounds": {
+    "minlat": 43.2706383,
+    "minlon": 76.9466410,
+    "maxlat": 43.2707981,
+    "maxlon": 76.9481867
+  },
+  "nodes": [
+    2186433255,
+    12402610085,
+    498715938
+  ],
+  "geometry": [
+    { "lat": 43.2707981, "lon": 76.9481867 },
+    { "lat": 43.2706644, "lon": 76.9468933 },
+    { "lat": 43.2706383, "lon": 76.9466410 }
+  ],
+  "tags": {
+    "bicycle": "permit",
+    "busway:right": "lane",
+    "cycleway:left": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 230093586,
+  "bounds": {
+    "minlat": 43.2380975,
+    "minlon": 76.8094232,
+    "maxlat": 43.2445466,
+    "maxlon": 76.8330222
+  },
+  "nodes": [
+    9963085989,
+    299436321,
+    10995095825,
+    14433242990,
+    243883493,
+    4418237806,
+    11258360890,
+    243883495,
+    4306331418,
+    2351445708,
+    4031248679,
+    4031248681,
+    12060857725,
+    14433246216,
+    2794312340,
+    2794312341,
+    13064912588,
+    12407213979,
+    290938012,
+    12407213984,
+    4418238025,
+    3867325067,
+    12029155848,
+    2351433553,
+    3253940088,
+    254421843,
+    4288325421,
+    14433051528,
+    4068152712,
+    4068152714,
+    2475146897,
+    2475146898,
+    3645889762,
+    14433051530,
+    3645889767,
+    296051047
+  ],
+  "geometry": [
+    { "lat": 43.2380975, "lon": 76.8094232 },
+    { "lat": 43.2382448, "lon": 76.8097716 },
+    { "lat": 43.2385777, "lon": 76.8105676 },
+    { "lat": 43.2390062, "lon": 76.8115572 },
+    { "lat": 43.2396214, "lon": 76.8129780 },
+    { "lat": 43.2397084, "lon": 76.8132379 },
+    { "lat": 43.2398166, "lon": 76.8135648 },
+    { "lat": 43.2399238, "lon": 76.8139497 },
+    { "lat": 43.2400848, "lon": 76.8146602 },
+    { "lat": 43.2406089, "lon": 76.8168067 },
+    { "lat": 43.2409200, "lon": 76.8181602 },
+    { "lat": 43.2410114, "lon": 76.8185688 },
+    { "lat": 43.2412225, "lon": 76.8194578 },
+    { "lat": 43.2412840, "lon": 76.8197114 },
+    { "lat": 43.2413184, "lon": 76.8198531 },
+    { "lat": 43.2414803, "lon": 76.8205472 },
+    { "lat": 43.2418251, "lon": 76.8219724 },
+    { "lat": 43.2418461, "lon": 76.8220591 },
+    { "lat": 43.2419024, "lon": 76.8222918 },
+    { "lat": 43.2419518, "lon": 76.8224971 },
+    { "lat": 43.2426616, "lon": 76.8254477 },
+    { "lat": 43.2428683, "lon": 76.8262661 },
+    { "lat": 43.2429293, "lon": 76.8265290 },
+    { "lat": 43.2429865, "lon": 76.8267752 },
+    { "lat": 43.2432056, "lon": 76.8277021 },
+    { "lat": 43.2435210, "lon": 76.8289917 },
+    { "lat": 43.2435717, "lon": 76.8291809 },
+    { "lat": 43.2437038, "lon": 76.8296982 },
+    { "lat": 43.2439845, "lon": 76.8307977 },
+    { "lat": 43.2440906, "lon": 76.8312540 },
+    { "lat": 43.2441340, "lon": 76.8314173 },
+    { "lat": 43.2442524, "lon": 76.8318830 },
+    { "lat": 43.2443414, "lon": 76.8322240 },
+    { "lat": 43.2443918, "lon": 76.8324223 },
+    { "lat": 43.2444895, "lon": 76.8328063 },
+    { "lat": 43.2445466, "lon": 76.8330222 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lane",
+    "highway": "primary",
+    "int_ref": "AH5;AH60;E 40",
+    "lanes": "6",
+    "lanes:bus": "1",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "ref": "KАZ06",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 245024073,
+  "bounds": {
+    "minlat": 43.2590236,
+    "minlon": 76.8873011,
+    "maxlat": 43.2592242,
+    "maxlon": 76.8878861
+  },
+  "nodes": [
+    2522869622,
+    10989863589,
+    293697813
+  ],
+  "geometry": [
+    { "lat": 43.2590236, "lon": 76.8873011 },
+    { "lat": 43.2591004, "lon": 76.8875250 },
+    { "lat": 43.2592242, "lon": 76.8878861 }
+  ],
+  "tags": {
+    "cutting": "yes",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "3",
+    "layer": "-1",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 245024074,
+  "bounds": {
+    "minlat": 43.2588784,
+    "minlon": 76.8859224,
+    "maxlat": 43.2590710,
+    "maxlon": 76.8864901
+  },
+  "nodes": [
+    2522869623,
+    260359419
+  ],
+  "geometry": [
+    { "lat": 43.2590710, "lon": 76.8864901 },
+    { "lat": 43.2588784, "lon": 76.8859224 }
+  ],
+  "tags": {
+    "cutting": "yes",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "3",
+    "layer": "-1",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "ул. Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 245024075,
+  "bounds": {
+    "minlat": 43.2590710,
+    "minlon": 76.8864901,
+    "maxlat": 43.2593361,
+    "maxlon": 76.8872716
+  },
+  "nodes": [
+    2522869624,
+    293697822,
+    2522869623
+  ],
+  "geometry": [
+    { "lat": 43.2593361, "lon": 76.8872716 },
+    { "lat": 43.2593029, "lon": 76.8871738 },
+    { "lat": 43.2590710, "lon": 76.8864901 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "3",
+    "layer": "-1",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 245024076,
+  "bounds": {
+    "minlat": 43.2587528,
+    "minlon": 76.8865109,
+    "maxlat": 43.2590236,
+    "maxlon": 76.8873011
+  },
+  "nodes": [
+    2522869621,
+    530287138,
+    2522869622
+  ],
+  "geometry": [
+    { "lat": 43.2587528, "lon": 76.8865109 },
+    { "lat": 43.2587705, "lon": 76.8865630 },
+    { "lat": 43.2590236, "lon": 76.8873011 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "3",
+    "layer": "-1",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 252652325,
+  "bounds": {
+    "minlat": 43.2471800,
+    "minlon": 76.8412284,
+    "maxlat": 43.2474553,
+    "maxlon": 76.8418491
+  },
+  "nodes": [
+    2586949002,
+    243878850
+  ],
+  "geometry": [
+    { "lat": 43.2471800, "lon": 76.8412284 },
+    { "lat": 43.2474553, "lon": 76.8418491 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 252652326,
+  "bounds": {
+    "minlat": 43.2472815,
+    "minlon": 76.8410920,
+    "maxlat": 43.2475526,
+    "maxlon": 76.8417599
+  },
+  "nodes": [
+    243878885,
+    14419182960,
+    2586949005
+  ],
+  "geometry": [
+    { "lat": 43.2475526, "lon": 76.8417599 },
+    { "lat": 43.2473221, "lon": 76.8411818 },
+    { "lat": 43.2472815, "lon": 76.8410920 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 252652327,
+  "bounds": {
+    "minlat": 43.2474553,
+    "minlon": 76.8418491,
+    "maxlat": 43.2476795,
+    "maxlon": 76.8421437
+  },
+  "nodes": [
+    243878850,
+    3903227091,
+    2586949011,
+    2586949012
+  ],
+  "geometry": [
+    { "lat": 43.2474553, "lon": 76.8418491 },
+    { "lat": 43.2474929, "lon": 76.8419182 },
+    { "lat": 43.2475326, "lon": 76.8419882 },
+    { "lat": 43.2476795, "lon": 76.8421437 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "alt_ref": "1",
+    "boundary": "administrative",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 252652328,
+  "bounds": {
+    "minlat": 43.2460994,
+    "minlon": 76.8380498,
+    "maxlat": 43.2472815,
+    "maxlon": 76.8410920
+  },
+  "nodes": [
+    2586949005,
+    2586949003,
+    2586948998,
+    2586948984,
+    243878884,
+    1389358629
+  ],
+  "geometry": [
+    { "lat": 43.2472815, "lon": 76.8410920 },
+    { "lat": 43.2471651, "lon": 76.8408229 },
+    { "lat": 43.2468107, "lon": 76.8399782 },
+    { "lat": 43.2466016, "lon": 76.8394462 },
+    { "lat": 43.2464251, "lon": 76.8389693 },
+    { "lat": 43.2460994, "lon": 76.8380498 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "bridge": "yes",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "6",
+    "layer": "1",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 257692784,
+  "bounds": {
+    "minlat": 43.2579948,
+    "minlon": 76.8814874,
+    "maxlat": 43.2582383,
+    "maxlon": 76.8834878
+  },
+  "nodes": [
+    2631725891,
+    296080004,
+    530287135,
+    292229292,
+    5222072114
+  ],
+  "geometry": [
+    { "lat": 43.2582383, "lon": 76.8834878 },
+    { "lat": 43.2581818, "lon": 76.8831112 },
+    { "lat": 43.2581229, "lon": 76.8827537 },
+    { "lat": 43.2580540, "lon": 76.8821817 },
+    { "lat": 43.2579948, "lon": 76.8814874 }
+  ],
+  "tags": {
+    "alt_ref": "1",
+    "busway:right": "lane",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 258699193,
+  "bounds": {
+    "minlat": 43.2695624,
+    "minlon": 76.9343979,
+    "maxlat": 43.2696483,
+    "maxlon": 76.9361438
+  },
+  "nodes": [
+    254855245,
+    12235832193,
+    13208911299,
+    297447247
+  ],
+  "geometry": [
+    { "lat": 43.2695624, "lon": 76.9343979 },
+    { "lat": 43.2695679, "lon": 76.9345185 },
+    { "lat": 43.2696077, "lon": 76.9353979 },
+    { "lat": 43.2696483, "lon": 76.9361438 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "4",
+    "lanes:forward": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 258699194,
+  "bounds": {
+    "minlat": 43.2698874,
+    "minlon": 76.9396061,
+    "maxlat": 43.2700059,
+    "maxlon": 76.9413286
+  },
+  "nodes": [
+    259984553,
+    2640232861,
+    11365570919
+  ],
+  "geometry": [
+    { "lat": 43.2698874, "lon": 76.9396061 },
+    { "lat": 43.2699393, "lon": 76.9403503 },
+    { "lat": 43.2700059, "lon": 76.9413286 }
+  ],
+  "tags": {
+    "alt_ref": "1",
+    "bicycle": "yes",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes:forward": "through;left|through|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 281770149,
+  "bounds": {
+    "minlat": 43.2325052,
+    "minlon": 76.7892737,
+    "maxlat": 43.2331813,
+    "maxlon": 76.7961196
+  },
+  "nodes": [
+    260570105,
+    4835550504,
+    243884124,
+    2378109212,
+    4305895655
+  ],
+  "geometry": [
+    { "lat": 43.2331813, "lon": 76.7961196 },
+    { "lat": 43.2330634, "lon": 76.7948091 },
+    { "lat": 43.2329808, "lon": 76.7939258 },
+    { "lat": 43.2328014, "lon": 76.7920415 },
+    { "lat": 43.2325052, "lon": 76.7892737 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lanw",
+    "highway": "primary",
+    "int_ref": "AH5;AH60;E 40",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "ref": "KАZ06",
+    "smoothness": "intermediate",
+    "smoothness:date": "2019-05-04",
+    "source:smoothness": "https://travel.drom.ru/69126/",
+    "source:smoothness:2": "https://vse.kz/topic/490255-sostoianie-trass-kakovo-edinaia-tema-po-vsem-napr/page-167#entry34758944",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 281770154,
+  "bounds": {
+    "minlat": 43.2337856,
+    "minlon": 76.7988747,
+    "maxlat": 43.2346448,
+    "maxlon": 76.8008814
+  },
+  "nodes": [
+    299436927,
+    12235159969,
+    291170106,
+    11072054231,
+    291171946
+  ],
+  "geometry": [
+    { "lat": 43.2346448, "lon": 76.8008814 },
+    { "lat": 43.2344067, "lon": 76.8003464 },
+    { "lat": 43.2341334, "lon": 76.7997324 },
+    { "lat": 43.2339791, "lon": 76.7993608 },
+    { "lat": 43.2337856, "lon": 76.7988747 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lanw",
+    "highway": "primary",
+    "int_ref": "AH5;AH60;E 40",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "ref": "KАZ06",
+    "smoothness": "intermediate",
+    "smoothness:date": "2019-05-04",
+    "source:smoothness": "https://travel.drom.ru/69126/",
+    "source:smoothness:2": "https://vse.kz/topic/490255-sostoianie-trass-kakovo-edinaia-tema-po-vsem-napr/page-167#entry34758944",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 281770156,
+  "bounds": {
+    "minlat": 43.2346448,
+    "minlon": 76.8008814,
+    "maxlat": 43.2382496,
+    "maxlon": 76.8094219
+  },
+  "nodes": [
+    9963085987,
+    10995095832,
+    10995095834,
+    2343725042,
+    10995095826,
+    2343725038,
+    10285547564,
+    1238580013,
+    4806764533,
+    11027075563,
+    4418237796,
+    299436927
+  ],
+  "geometry": [
+    { "lat": 43.2382496, "lon": 76.8094219 },
+    { "lat": 43.2381899, "lon": 76.8092785 },
+    { "lat": 43.2381423, "lon": 76.8091651 },
+    { "lat": 43.2380594, "lon": 76.8089675 },
+    { "lat": 43.2379718, "lon": 76.8087646 },
+    { "lat": 43.2373070, "lon": 76.8072243 },
+    { "lat": 43.2363656, "lon": 76.8049591 },
+    { "lat": 43.2362966, "lon": 76.8047931 },
+    { "lat": 43.2361734, "lon": 76.8045134 },
+    { "lat": 43.2356935, "lon": 76.8034239 },
+    { "lat": 43.2354363, "lon": 76.8028397 },
+    { "lat": 43.2346448, "lon": 76.8008814 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lanw",
+    "highway": "primary",
+    "int_ref": "AH5;AH60;E 40",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "ref": "KАZ06",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 301511266,
+  "bounds": {
+    "minlat": 43.2323562,
+    "minlon": 76.7893059,
+    "maxlat": 43.2332104,
+    "maxlon": 76.7975652
+  },
+  "nodes": [
+    4305895654,
+    1842586486,
+    243884130,
+    11072028293,
+    4418237368,
+    3191754748,
+    4306297520,
+    260570310
+  ],
+  "geometry": [
+    { "lat": 43.2323562, "lon": 76.7893059 },
+    { "lat": 43.2326453, "lon": 76.7920852 },
+    { "lat": 43.2328034, "lon": 76.7939609 },
+    { "lat": 43.2328294, "lon": 76.7942546 },
+    { "lat": 43.2329127, "lon": 76.7951972 },
+    { "lat": 43.2330108, "lon": 76.7961577 },
+    { "lat": 43.2331422, "lon": 76.7971237 },
+    { "lat": 43.2332104, "lon": 76.7975652 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lanw",
+    "highway": "primary",
+    "int_ref": "AH5;AH60;E 40",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "ref": "KАZ06",
+    "smoothness": "intermediate",
+    "smoothness:date": "2019-05-04",
+    "source:smoothness": "https://travel.drom.ru/69126/",
+    "source:smoothness:2": "https://vse.kz/topic/490255-sostoianie-trass-kakovo-edinaia-tema-po-vsem-napr/page-167#entry34758944",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 307906328,
+  "bounds": {
+    "minlat": 43.2311470,
+    "minlon": 76.7763761,
+    "maxlat": 43.2322665,
+    "maxlon": 76.7869853
+  },
+  "nodes": [
+    5895730168,
+    11296127566,
+    8258417755,
+    9801560042,
+    10995208755,
+    9801560038,
+    1841991644,
+    4806764534,
+    10995095827,
+    1838259304,
+    4305895656
+  ],
+  "geometry": [
+    { "lat": 43.2322665, "lon": 76.7869853 },
+    { "lat": 43.2321580, "lon": 76.7859563 },
+    { "lat": 43.2317186, "lon": 76.7817930 },
+    { "lat": 43.2316953, "lon": 76.7815719 },
+    { "lat": 43.2316498, "lon": 76.7811410 },
+    { "lat": 43.2316114, "lon": 76.7807768 },
+    { "lat": 43.2315586, "lon": 76.7802763 },
+    { "lat": 43.2314631, "lon": 76.7793712 },
+    { "lat": 43.2314482, "lon": 76.7792305 },
+    { "lat": 43.2314107, "lon": 76.7788749 },
+    { "lat": 43.2311470, "lon": 76.7763761 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "highway:category": "kz:1в;ru:1в",
+    "int_ref": "AH5;AH60;E 40",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes",
+    "ref": "KАZ06",
+    "smoothness": "intermediate",
+    "smoothness:date": "2019-05-04",
+    "source:smoothness": "https://travel.drom.ru/69126/",
+    "source:smoothness:2": "https://vse.kz/topic/490255-sostoianie-trass-kakovo-edinaia-tema-po-vsem-napr/page-167#entry34758944",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 311211584,
+  "bounds": {
+    "minlat": 43.2311992,
+    "minlon": 76.7781340,
+    "maxlat": 43.2321829,
+    "maxlon": 76.7874885
+  },
+  "nodes": [
+    9352546246,
+    1841991447,
+    10673801422,
+    10995095831
+  ],
+  "geometry": [
+    { "lat": 43.2311992, "lon": 76.7781340 },
+    { "lat": 43.2313230, "lon": 76.7793134 },
+    { "lat": 43.2315244, "lon": 76.7812319 },
+    { "lat": 43.2321829, "lon": 76.7874885 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "highway:category": "kz:1в;ru:1в",
+    "int_ref": "AH5;AH60;E 40",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes",
+    "ref": "KАZ06",
+    "smoothness": "intermediate",
+    "smoothness:date": "2019-05-04",
+    "source:smoothness": "https://travel.drom.ru/69126/",
+    "source:smoothness:2": "https://vse.kz/topic/490255-sostoianie-trass-kakovo-edinaia-tema-po-vsem-napr/page-167#entry34758944",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 314421869,
+  "bounds": {
+    "minlat": 43.2709140,
+    "minlon": 76.9533904,
+    "maxlat": 43.2710865,
+    "maxlon": 76.9546474
+  },
+  "nodes": [
+    2186433309,
+    12297753506,
+    3204632835,
+    2186433291
+  ],
+  "geometry": [
+    { "lat": 43.2709140, "lon": 76.9533904 },
+    { "lat": 43.2709577, "lon": 76.9537544 },
+    { "lat": 43.2710234, "lon": 76.9542091 },
+    { "lat": 43.2710865, "lon": 76.9546474 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes",
+    "turn:lanes:forward": "through|through|right"
+  }
+},
+{
+  "type": "way",
+  "id": 314421871,
+  "bounds": {
+    "minlat": 43.2707131,
+    "minlon": 76.9515642,
+    "maxlat": 43.2707725,
+    "maxlon": 76.9521486
+  },
+  "nodes": [
+    2186319315,
+    2186319278
+  ],
+  "geometry": [
+    { "lat": 43.2707131, "lon": 76.9515642 },
+    { "lat": 43.2707725, "lon": 76.9521486 }
+  ],
+  "tags": {
+    "bus": "only",
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 314421872,
+  "bounds": {
+    "minlat": 43.2701230,
+    "minlon": 76.9430465,
+    "maxlat": 43.2702671,
+    "maxlon": 76.9448080
+  },
+  "nodes": [
+    260143795,
+    10981953883,
+    297124196
+  ],
+  "geometry": [
+    { "lat": 43.2701230, "lon": 76.9430465 },
+    { "lat": 43.2701340, "lon": 76.9432045 },
+    { "lat": 43.2702671, "lon": 76.9448080 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes:forward": "through|through|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 314421873,
+  "bounds": {
+    "minlat": 43.2704756,
+    "minlon": 76.9482307,
+    "maxlat": 43.2706032,
+    "maxlon": 76.9500206
+  },
+  "nodes": [
+    2186433335,
+    3204632819,
+    11088470554,
+    2186433331
+  ],
+  "geometry": [
+    { "lat": 43.2704756, "lon": 76.9482307 },
+    { "lat": 43.2704990, "lon": 76.9485502 },
+    { "lat": 43.2705565, "lon": 76.9494076 },
+    { "lat": 43.2706032, "lon": 76.9500206 }
+  ],
+  "tags": {
+    "busway:left": "lane",
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 314421874,
+  "bounds": {
+    "minlat": 43.2706032,
+    "minlon": 76.9500206,
+    "maxlat": 43.2707131,
+    "maxlon": 76.9515642
+  },
+  "nodes": [
+    2186433331,
+    2186319351,
+    2186319315
+  ],
+  "geometry": [
+    { "lat": 43.2706032, "lon": 76.9500206 },
+    { "lat": 43.2706909, "lon": 76.9512523 },
+    { "lat": 43.2707131, "lon": 76.9515642 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:left": "lane",
+    "cycleway": "no",
+    "cycleway:left": "no",
+    "cycleway:right": "share_busway",
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes:forward": "through|right|right"
+  }
+},
+{
+  "type": "way",
+  "id": 314444758,
+  "bounds": {
+    "minlat": 43.2698655,
+    "minlon": 76.9361661,
+    "maxlat": 43.2699970,
+    "maxlon": 76.9378009
+  },
+  "nodes": [
+    259988505,
+    12235832372,
+    490913794
+  ],
+  "geometry": [
+    { "lat": 43.2699970, "lon": 76.9378009 },
+    { "lat": 43.2699810, "lon": 76.9376023 },
+    { "lat": 43.2698655, "lon": 76.9361661 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 314444759,
+  "bounds": {
+    "minlat": 43.2701391,
+    "minlon": 76.9395686,
+    "maxlat": 43.2703674,
+    "maxlon": 76.9426333
+  },
+  "nodes": [
+    260554352,
+    5148150031,
+    259984555
+  ],
+  "geometry": [
+    { "lat": 43.2703674, "lon": 76.9426333 },
+    { "lat": 43.2701973, "lon": 76.9403257 },
+    { "lat": 43.2701391, "lon": 76.9395686 }
+  ],
+  "tags": {
+    "alt_ref": "1",
+    "bicycle": "yes",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes:forward": "through;left|through|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 314444760,
+  "bounds": {
+    "minlat": 43.2710136,
+    "minlon": 76.9511143,
+    "maxlat": 43.2710567,
+    "maxlon": 76.9517324
+  },
+  "nodes": [
+    2186319262,
+    2186319244,
+    2186319291
+  ],
+  "geometry": [
+    { "lat": 43.2710567, "lon": 76.9517324 },
+    { "lat": 43.2710285, "lon": 76.9513419 },
+    { "lat": 43.2710136, "lon": 76.9511143 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:right": "lane",
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes:forward": "through|through|right"
+  }
+},
+{
+  "type": "way",
+  "id": 314444761,
+  "bounds": {
+    "minlat": 43.2699970,
+    "minlon": 76.9378009,
+    "maxlat": 43.2701391,
+    "maxlon": 76.9395686
+  },
+  "nodes": [
+    259984555,
+    3111325694,
+    4625105133,
+    12235832374,
+    259988505
+  ],
+  "geometry": [
+    { "lat": 43.2701391, "lon": 76.9395686 },
+    { "lat": 43.2700884, "lon": 76.9389375 },
+    { "lat": 43.2700558, "lon": 76.9385331 },
+    { "lat": 43.2700116, "lon": 76.9379827 },
+    { "lat": 43.2699970, "lon": 76.9378009 }
+  ],
+  "tags": {
+    "bicycle": "yes",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes:forward": "through|through|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 314444762,
+  "bounds": {
+    "minlat": 43.2709272,
+    "minlon": 76.9498772,
+    "maxlat": 43.2710136,
+    "maxlon": 76.9511143
+  },
+  "nodes": [
+    2186319291,
+    2368193907,
+    2186319288
+  ],
+  "geometry": [
+    { "lat": 43.2710136, "lon": 76.9511143 },
+    { "lat": 43.2710017, "lon": 76.9509646 },
+    { "lat": 43.2709272, "lon": 76.9498772 }
+  ],
+  "tags": {
+    "bicycle": "permit",
+    "busway:right": "lane",
+    "cycleway:left": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes",
+    "turn:lanes:forward": "through|through|right"
+  }
+},
+{
+  "type": "way",
+  "id": 314444763,
+  "bounds": {
+    "minlat": 43.2710567,
+    "minlon": 76.9517324,
+    "maxlat": 43.2712643,
+    "maxlon": 76.9546125
+  },
+  "nodes": [
+    2186433224,
+    2186319134,
+    2186433220,
+    11530177828,
+    2186319327,
+    2186319262
+  ],
+  "geometry": [
+    { "lat": 43.2712643, "lon": 76.9546125 },
+    { "lat": 43.2712410, "lon": 76.9543115 },
+    { "lat": 43.2711712, "lon": 76.9533330 },
+    { "lat": 43.2710889, "lon": 76.9521785 },
+    { "lat": 43.2710761, "lon": 76.9520020 },
+    { "lat": 43.2710567, "lon": 76.9517324 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "cycleway:left": "no",
+    "cycleway:right": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes",
+    "turn:lanes:forward": "through|through|right"
+  }
+},
+{
+  "type": "way",
+  "id": 314773011,
+  "bounds": {
+    "minlat": 43.2434230,
+    "minlon": 76.8280958,
+    "maxlat": 43.2437230,
+    "maxlon": 76.8292482
+  },
+  "nodes": [
+    243883410,
+    10995095824,
+    6208898747,
+    2343725044
+  ],
+  "geometry": [
+    { "lat": 43.2437230, "lon": 76.8292482 },
+    { "lat": 43.2436078, "lon": 76.8288380 },
+    { "lat": 43.2435830, "lon": 76.8287498 },
+    { "lat": 43.2434230, "lon": 76.8280958 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "alt_ref": "1",
+    "boundary": "administrative",
+    "busway:right": "lanw",
+    "highway": "primary",
+    "int_ref": "AH5;AH60;E 40",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "ref": "KАZ06"
+  }
+},
+{
+  "type": "way",
+  "id": 314773012,
+  "bounds": {
+    "minlat": 43.2433556,
+    "minlon": 76.8277822,
+    "maxlat": 43.2434230,
+    "maxlon": 76.8280958
+  },
+  "nodes": [
+    2343725044,
+    2356094394
+  ],
+  "geometry": [
+    { "lat": 43.2434230, "lon": 76.8280958 },
+    { "lat": 43.2433556, "lon": 76.8277822 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "int_ref": "AH5;AH60;E 40",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "ref": "KАZ06",
+    "turn:lanes:forward": "through|through|through;right|right"
+  }
+},
+{
+  "type": "way",
+  "id": 314773014,
+  "bounds": {
+    "minlat": 43.2459153,
+    "minlon": 76.8373978,
+    "maxlat": 43.2460994,
+    "maxlon": 76.8380498
+  },
+  "nodes": [
+    1389358629,
+    292229219
+  ],
+  "geometry": [
+    { "lat": 43.2460994, "lon": 76.8380498 },
+    { "lat": 43.2459153, "lon": 76.8373978 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "alt_ref": "1",
+    "boundary": "administrative",
+    "bridge": "yes",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "6",
+    "layer": "1",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "through|through|through|right"
+  }
+},
+{
+  "type": "way",
+  "id": 314773017,
+  "bounds": {
+    "minlat": 43.2451942,
+    "minlon": 76.8349553,
+    "maxlat": 43.2459153,
+    "maxlon": 76.8373978
+  },
+  "nodes": [
+    292229219,
+    243881208,
+    4418238105
+  ],
+  "geometry": [
+    { "lat": 43.2459153, "lon": 76.8373978 },
+    { "lat": 43.2456605, "lon": 76.8366155 },
+    { "lat": 43.2451942, "lon": 76.8349553 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "alt_ref": "1",
+    "boundary": "administrative",
+    "bridge": "yes",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "6",
+    "layer": "1",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "ref": "A-2",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 314773018,
+  "bounds": {
+    "minlat": 43.2398118,
+    "minlon": 76.8130561,
+    "maxlat": 43.2433556,
+    "maxlon": 76.8277822
+  },
+  "nodes": [
+    2356094394,
+    2356094386,
+    14433051526,
+    10978085005,
+    10978085006,
+    10978085016,
+    4273765848,
+    4273765847,
+    10978085018,
+    4200509284,
+    2630142146,
+    4200509281,
+    14433051525,
+    14420578658,
+    4200509278,
+    1933991492,
+    2644255948,
+    14433051524,
+    14420578653,
+    11002072192,
+    2347221873,
+    4418238089,
+    243883491,
+    11258360889,
+    243883580
+  ],
+  "geometry": [
+    { "lat": 43.2433556, "lon": 76.8277822 },
+    { "lat": 43.2431015, "lon": 76.8267218 },
+    { "lat": 43.2430052, "lon": 76.8263019 },
+    { "lat": 43.2429558, "lon": 76.8260864 },
+    { "lat": 43.2429334, "lon": 76.8259866 },
+    { "lat": 43.2428508, "lon": 76.8256182 },
+    { "lat": 43.2427943, "lon": 76.8253665 },
+    { "lat": 43.2426524, "lon": 76.8247687 },
+    { "lat": 43.2425427, "lon": 76.8243043 },
+    { "lat": 43.2423968, "lon": 76.8236863 },
+    { "lat": 43.2422533, "lon": 76.8230808 },
+    { "lat": 43.2420394, "lon": 76.8222128 },
+    { "lat": 43.2419601, "lon": 76.8218821 },
+    { "lat": 43.2418217, "lon": 76.8213043 },
+    { "lat": 43.2416170, "lon": 76.8204499 },
+    { "lat": 43.2414650, "lon": 76.8197457 },
+    { "lat": 43.2414048, "lon": 76.8195068 },
+    { "lat": 43.2410751, "lon": 76.8181171 },
+    { "lat": 43.2409301, "lon": 76.8175058 },
+    { "lat": 43.2408166, "lon": 76.8170275 },
+    { "lat": 43.2407529, "lon": 76.8167595 },
+    { "lat": 43.2402403, "lon": 76.8145059 },
+    { "lat": 43.2400954, "lon": 76.8139332 },
+    { "lat": 43.2399618, "lon": 76.8134870 },
+    { "lat": 43.2398118, "lon": 76.8130561 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lane",
+    "highway": "primary",
+    "int_ref": "AH5;AH60;E 40",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "ref": "KАZ06",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 323385156,
+  "bounds": {
+    "minlat": 43.2450652,
+    "minlon": 76.8350110,
+    "maxlat": 43.2471800,
+    "maxlon": 76.8412284
+  },
+  "nodes": [
+    2586948928,
+    4418238110,
+    243881262,
+    243881269,
+    2586948973,
+    2586948977,
+    2586948989,
+    2586949002
+  ],
+  "geometry": [
+    { "lat": 43.2450652, "lon": 76.8350110 },
+    { "lat": 43.2455420, "lon": 76.8366800 },
+    { "lat": 43.2457469, "lon": 76.8373618 },
+    { "lat": 43.2461061, "lon": 76.8384356 },
+    { "lat": 43.2463361, "lon": 76.8390974 },
+    { "lat": 43.2465735, "lon": 76.8397091 },
+    { "lat": 43.2467006, "lon": 76.8400540 },
+    { "lat": 43.2471800, "lon": 76.8412284 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "bridge": "yes",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "6",
+    "layer": "1",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "ref": "A-2"
+  }
+},
+{
+  "type": "way",
+  "id": 330579503,
+  "bounds": {
+    "minlat": 43.2578169,
+    "minlon": 76.8691775,
+    "maxlat": 43.2579814,
+    "maxlon": 76.8702828
+  },
+  "nodes": [
+    2798364685,
+    10751763785,
+    260122067
+  ],
+  "geometry": [
+    { "lat": 43.2578169, "lon": 76.8691775 },
+    { "lat": 43.2579510, "lon": 76.8700668 },
+    { "lat": 43.2579814, "lon": 76.8702828 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes:forward": "left|through;left|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 330579504,
+  "bounds": {
+    "minlat": 43.2575351,
+    "minlon": 76.8784556,
+    "maxlat": 43.2575963,
+    "maxlon": 76.8795992
+  },
+  "nodes": [
+    3375519707,
+    13957544484,
+    250878143
+  ],
+  "geometry": [
+    { "lat": 43.2575963, "lon": 76.8784556 },
+    { "lat": 43.2575826, "lon": 76.8787110 },
+    { "lat": 43.2575351, "lon": 76.8795992 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes:forward": "through|through|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 330579505,
+  "bounds": {
+    "minlat": 43.2510707,
+    "minlon": 76.8530120,
+    "maxlat": 43.2512664,
+    "maxlon": 76.8538529
+  },
+  "nodes": [
+    260143983,
+    10282815551,
+    260143805
+  ],
+  "geometry": [
+    { "lat": 43.2512664, "lon": 76.8538529 },
+    { "lat": 43.2510901, "lon": 76.8530953 },
+    { "lat": 43.2510707, "lon": 76.8530120 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "5",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "turn:lanes:forward": "left|left|through;left|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 330579506,
+  "bounds": {
+    "minlat": 43.2578157,
+    "minlon": 76.8742045,
+    "maxlat": 43.2578909,
+    "maxlon": 76.8752653
+  },
+  "nodes": [
+    3375519708,
+    259988409
+  ],
+  "geometry": [
+    { "lat": 43.2578909, "lon": 76.8742045 },
+    { "lat": 43.2578157, "lon": 76.8752653 }
+  ],
+  "tags": {
+    "alt_ref": "1",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "turn:lanes:forward": "through;left|through|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 330579507,
+  "bounds": {
+    "minlat": 43.2541205,
+    "minlon": 76.8610681,
+    "maxlat": 43.2555274,
+    "maxlon": 76.8630625
+  },
+  "nodes": [
+    3375519698,
+    12253112557,
+    13765902503,
+    12926317910,
+    12804578952,
+    2198750431
+  ],
+  "geometry": [
+    { "lat": 43.2541205, "lon": 76.8610681 },
+    { "lat": 43.2543254, "lon": 76.8613564 },
+    { "lat": 43.2546759, "lon": 76.8618539 },
+    { "lat": 43.2549293, "lon": 76.8622136 },
+    { "lat": 43.2554126, "lon": 76.8628996 },
+    { "lat": 43.2555274, "lon": 76.8630625 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "5",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "trolley_wire": "yes",
+    "turn:lanes:forward": "left|through;left|through|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 330579508,
+  "bounds": {
+    "minlat": 43.2556241,
+    "minlon": 76.8629092,
+    "maxlat": 43.2560311,
+    "maxlon": 76.8634572
+  },
+  "nodes": [
+    3375519704,
+    12804578955,
+    2198752445
+  ],
+  "geometry": [
+    { "lat": 43.2560311, "lon": 76.8634572 },
+    { "lat": 43.2557964, "lon": 76.8631412 },
+    { "lat": 43.2556241, "lon": 76.8629092 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes:forward": "left;through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 330579509,
+  "bounds": {
+    "minlat": 43.2575963,
+    "minlon": 76.8752653,
+    "maxlat": 43.2578157,
+    "maxlon": 76.8784556
+  },
+  "nodes": [
+    259988409,
+    5156512093,
+    292229422,
+    14420030540,
+    5198048268,
+    5198048263,
+    3375519707
+  ],
+  "geometry": [
+    { "lat": 43.2578157, "lon": 76.8752653 },
+    { "lat": 43.2577162, "lon": 76.8765462 },
+    { "lat": 43.2576632, "lon": 76.8774113 },
+    { "lat": 43.2576441, "lon": 76.8777260 },
+    { "lat": 43.2576422, "lon": 76.8777577 },
+    { "lat": 43.2576096, "lon": 76.8782526 },
+    { "lat": 43.2575963, "lon": 76.8784556 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 330579510,
+  "bounds": {
+    "minlat": 43.2566631,
+    "minlon": 76.8653370,
+    "maxlat": 43.2578169,
+    "maxlon": 76.8691775
+  },
+  "nodes": [
+    9963093753,
+    296027370,
+    5223741079,
+    296027372,
+    5223741067,
+    243878597,
+    2798359310,
+    2798364685
+  ],
+  "geometry": [
+    { "lat": 43.2566631, "lon": 76.8653370 },
+    { "lat": 43.2569843, "lon": 76.8662791 },
+    { "lat": 43.2572284, "lon": 76.8670265 },
+    { "lat": 43.2573026, "lon": 76.8672775 },
+    { "lat": 43.2573802, "lon": 76.8675060 },
+    { "lat": 43.2575995, "lon": 76.8682743 },
+    { "lat": 43.2577316, "lon": 76.8687480 },
+    { "lat": 43.2578169, "lon": 76.8691775 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 330579511,
+  "bounds": {
+    "minlat": 43.2578909,
+    "minlon": 76.8702828,
+    "maxlat": 43.2580237,
+    "maxlon": 76.8742045
+  },
+  "nodes": [
+    260122067,
+    10751763766,
+    5223741066,
+    14398832766,
+    243878602,
+    243878572,
+    14420412410,
+    3375519708
+  ],
+  "geometry": [
+    { "lat": 43.2579814, "lon": 76.8702828 },
+    { "lat": 43.2580002, "lon": 76.8704724 },
+    { "lat": 43.2580237, "lon": 76.8708473 },
+    { "lat": 43.2580125, "lon": 76.8718876 },
+    { "lat": 43.2580107, "lon": 76.8720529 },
+    { "lat": 43.2579828, "lon": 76.8727878 },
+    { "lat": 43.2579078, "lon": 76.8739444 },
+    { "lat": 43.2578909, "lon": 76.8742045 }
+  ],
+  "tags": {
+    "alt_ref": "1",
+    "busway:right": "lane",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 330579512,
+  "bounds": {
+    "minlat": 43.2512664,
+    "minlon": 76.8538529,
+    "maxlat": 43.2556241,
+    "maxlon": 76.8629092
+  },
+  "nodes": [
+    2198752445,
+    9947103584,
+    4609465553,
+    13765902501,
+    10989795176,
+    11821371587,
+    4198882944,
+    11942287869,
+    11942287871,
+    243878827,
+    6202516633,
+    4198882930,
+    243878825,
+    530287125,
+    13957544475,
+    13824003711,
+    12960566159,
+    11883488184,
+    11942287880,
+    13765902511,
+    530287128,
+    10170981452,
+    260143983
+  ],
+  "geometry": [
+    { "lat": 43.2556241, "lon": 76.8629092 },
+    { "lat": 43.2555156, "lon": 76.8627582 },
+    { "lat": 43.2552594, "lon": 76.8624043 },
+    { "lat": 43.2547506, "lon": 76.8616958 },
+    { "lat": 43.2542661, "lon": 76.8610212 },
+    { "lat": 43.2540099, "lon": 76.8606645 },
+    { "lat": 43.2538846, "lon": 76.8604900 },
+    { "lat": 43.2534106, "lon": 76.8597735 },
+    { "lat": 43.2531275, "lon": 76.8593233 },
+    { "lat": 43.2528045, "lon": 76.8588574 },
+    { "lat": 43.2526181, "lon": 76.8585115 },
+    { "lat": 43.2524680, "lon": 76.8581801 },
+    { "lat": 43.2524006, "lon": 76.8580410 },
+    { "lat": 43.2522763, "lon": 76.8577034 },
+    { "lat": 43.2521662, "lon": 76.8573590 },
+    { "lat": 43.2520720, "lon": 76.8570000 },
+    { "lat": 43.2520111, "lon": 76.8567670 },
+    { "lat": 43.2519008, "lon": 76.8563364 },
+    { "lat": 43.2518118, "lon": 76.8560054 },
+    { "lat": 43.2516268, "lon": 76.8553156 },
+    { "lat": 43.2516105, "lon": 76.8552509 },
+    { "lat": 43.2514543, "lon": 76.8546163 },
+    { "lat": 43.2512664, "lon": 76.8538529 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "trolley_wire": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 330579513,
+  "bounds": {
+    "minlat": 43.2574923,
+    "minlon": 76.8795992,
+    "maxlat": 43.2578116,
+    "maxlon": 76.8837623
+  },
+  "nodes": [
+    250878143,
+    243878573,
+    5754546589,
+    260544961,
+    13957544485,
+    662851866,
+    530287136,
+    13957544486,
+    260553564,
+    243878578
+  ],
+  "geometry": [
+    { "lat": 43.2575351, "lon": 76.8795992 },
+    { "lat": 43.2575030, "lon": 76.8802175 },
+    { "lat": 43.2574923, "lon": 76.8810207 },
+    { "lat": 43.2575294, "lon": 76.8817717 },
+    { "lat": 43.2575701, "lon": 76.8822286 },
+    { "lat": 43.2576239, "lon": 76.8826855 },
+    { "lat": 43.2576896, "lon": 76.8831639 },
+    { "lat": 43.2577334, "lon": 76.8834194 },
+    { "lat": 43.2577915, "lon": 76.8836627 },
+    { "lat": 43.2578116, "lon": 76.8837623 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 444338392,
+  "bounds": {
+    "minlat": 43.2477037,
+    "minlon": 76.8421981,
+    "maxlat": 43.2477823,
+    "maxlon": 76.8423918
+  },
+  "nodes": [
+    662744514,
+    10995107384,
+    3208176024
+  ],
+  "geometry": [
+    { "lat": 43.2477037, "lon": 76.8421981 },
+    { "lat": 43.2477430, "lon": 76.8422950 },
+    { "lat": 43.2477823, "lon": 76.8423918 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 444338393,
+  "bounds": {
+    "minlat": 43.2476795,
+    "minlon": 76.8421437,
+    "maxlat": 43.2477037,
+    "maxlon": 76.8421981
+  },
+  "nodes": [
+    2586949012,
+    662744514
+  ],
+  "geometry": [
+    { "lat": 43.2476795, "lon": 76.8421437 },
+    { "lat": 43.2477037, "lon": 76.8421981 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "highway": "primary",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 492787403,
+  "bounds": {
+    "minlat": 43.2497669,
+    "minlon": 76.8478407,
+    "maxlat": 43.2499461,
+    "maxlon": 76.8484927
+  },
+  "nodes": [
+    662744556,
+    530287122
+  ],
+  "geometry": [
+    { "lat": 43.2497669, "lon": 76.8478407 },
+    { "lat": 43.2499461, "lon": 76.8484927 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 492787404,
+  "bounds": {
+    "minlat": 43.2477823,
+    "minlon": 76.8423918,
+    "maxlat": 43.2482318,
+    "maxlon": 76.8434003
+  },
+  "nodes": [
+    3208176024,
+    530287121,
+    10244854385
+  ],
+  "geometry": [
+    { "lat": 43.2477823, "lon": 76.8423918 },
+    { "lat": 43.2478542, "lon": 76.8425626 },
+    { "lat": 43.2482318, "lon": 76.8434003 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 539713344,
+  "bounds": {
+    "minlat": 43.2579693,
+    "minlon": 76.8795746,
+    "maxlat": 43.2580196,
+    "maxlon": 76.8814874
+  },
+  "nodes": [
+    5222072114,
+    11897106076,
+    243878251,
+    11897106074,
+    250878142
+  ],
+  "geometry": [
+    { "lat": 43.2579948, "lon": 76.8814874 },
+    { "lat": 43.2579873, "lon": 76.8813056 },
+    { "lat": 43.2579693, "lon": 76.8808662 },
+    { "lat": 43.2579896, "lon": 76.8803446 },
+    { "lat": 43.2580196, "lon": 76.8795746 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left|left;through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 539987998,
+  "bounds": {
+    "minlat": 43.2662032,
+    "minlon": 76.9109891,
+    "maxlat": 43.2663498,
+    "maxlon": 76.9114814
+  },
+  "nodes": [
+    2259716010,
+    2259715989
+  ],
+  "geometry": [
+    { "lat": 43.2663498, "lon": 76.9114814 },
+    { "lat": 43.2662032, "lon": 76.9109891 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "8",
+    "lanes:backward": "4",
+    "lanes:forward": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 658697473,
+  "bounds": {
+    "minlat": 43.2668000,
+    "minlon": 76.9127887,
+    "maxlat": 43.2675278,
+    "maxlon": 76.9149430
+  },
+  "nodes": [
+    2259715723,
+    2259715917,
+    14465546060,
+    14465546059,
+    10935764684,
+    2259716432,
+    2259715909,
+    11689548267,
+    2259716181
+  ],
+  "geometry": [
+    { "lat": 43.2668000, "lon": 76.9127887 },
+    { "lat": 43.2669363, "lon": 76.9132707 },
+    { "lat": 43.2669565, "lon": 76.9133411 },
+    { "lat": 43.2669567, "lon": 76.9133416 },
+    { "lat": 43.2671498, "lon": 76.9138894 },
+    { "lat": 43.2672069, "lon": 76.9140375 },
+    { "lat": 43.2673247, "lon": 76.9143862 },
+    { "lat": 43.2674705, "lon": 76.9147923 },
+    { "lat": 43.2675278, "lon": 76.9149430 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek avenue",
+    "name:kk": "проспект Райымбека",
+    "name:ru": "проспект Раимбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 692522016,
+  "bounds": {
+    "minlat": 43.2475526,
+    "minlon": 76.8417599,
+    "maxlat": 43.2476795,
+    "maxlon": 76.8421437
+  },
+  "nodes": [
+    2586949012,
+    243878885
+  ],
+  "geometry": [
+    { "lat": 43.2476795, "lon": 76.8421437 },
+    { "lat": 43.2475526, "lon": 76.8417599 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "alt_ref": "1",
+    "boundary": "administrative",
+    "busway:right": "lanw",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 920685204,
+  "bounds": {
+    "minlat": 43.2920928,
+    "minlon": 77.0157058,
+    "maxlat": 43.2925777,
+    "maxlon": 77.0175188
+  },
+  "nodes": [
+    6769227865,
+    10278149716,
+    11782365142,
+    11186011274
+  ],
+  "geometry": [
+    { "lat": 43.2925777, "lon": 77.0175188 },
+    { "lat": 43.2924465, "lon": 77.0170230 },
+    { "lat": 43.2922582, "lon": 77.0163217 },
+    { "lat": 43.2920928, "lon": 77.0157058 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек Батыр көшесі",
+    "name:en": "Raymbek Batyr street",
+    "name:kk": "Райымбек Батыр көшесі",
+    "name:ru": "улица Райымбек Батыра",
+    "old_name": "Талгарский тракт",
+    "old_ref": "P-17",
+    "old_ref1": "P-1",
+    "ref": "KZ05-09",
+    "surface": "asphalt",
+    "wikipedia": "ru:Талгарский тракт (Алма-Ата)"
+  }
+},
+{
+  "type": "way",
+  "id": 1085596900,
+  "bounds": {
+    "minlat": 43.2508144,
+    "minlon": 76.8528632,
+    "maxlat": 43.2508464,
+    "maxlon": 76.8530128
+  },
+  "nodes": [
+    260143802,
+    6501388621
+  ],
+  "geometry": [
+    { "lat": 43.2508144, "lon": 76.8528632 },
+    { "lat": 43.2508464, "lon": 76.8530128 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1087396925,
+  "bounds": {
+    "minlat": 43.2560311,
+    "minlon": 76.8634572,
+    "maxlat": 43.2566037,
+    "maxlon": 76.8645137
+  },
+  "nodes": [
+    243878838,
+    10860095219,
+    6542295089,
+    243878833,
+    3375519704
+  ],
+  "geometry": [
+    { "lat": 43.2566037, "lon": 76.8645137 },
+    { "lat": 43.2565872, "lon": 76.8644792 },
+    { "lat": 43.2564563, "lon": 76.8641930 },
+    { "lat": 43.2563208, "lon": 76.8639237 },
+    { "lat": 43.2560311, "lon": 76.8634572 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1087396926,
+  "bounds": {
+    "minlat": 43.2566037,
+    "minlon": 76.8645137,
+    "maxlat": 43.2568488,
+    "maxlon": 76.8652342
+  },
+  "nodes": [
+    9963093752,
+    243878838
+  ],
+  "geometry": [
+    { "lat": 43.2568488, "lon": 76.8652342 },
+    { "lat": 43.2566037, "lon": 76.8645137 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "busway:right": "lane",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1087396927,
+  "bounds": {
+    "minlat": 43.2555274,
+    "minlon": 76.8630625,
+    "maxlat": 43.2565018,
+    "maxlon": 76.8648832
+  },
+  "nodes": [
+    2198750431,
+    12804578956,
+    4609463916,
+    243878593,
+    243878595,
+    296027367
+  ],
+  "geometry": [
+    { "lat": 43.2555274, "lon": 76.8630625 },
+    { "lat": 43.2556692, "lon": 76.8632821 },
+    { "lat": 43.2557325, "lon": 76.8633766 },
+    { "lat": 43.2560950, "lon": 76.8639311 },
+    { "lat": 43.2563146, "lon": 76.8643881 },
+    { "lat": 43.2565018, "lon": 76.8648832 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1087396928,
+  "bounds": {
+    "minlat": 43.2565018,
+    "minlon": 76.8648832,
+    "maxlat": 43.2566631,
+    "maxlon": 76.8653370
+  },
+  "nodes": [
+    296027367,
+    9963093753
+  ],
+  "geometry": [
+    { "lat": 43.2565018, "lon": 76.8648832 },
+    { "lat": 43.2566631, "lon": 76.8653370 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1087397078,
+  "bounds": {
+    "minlat": 43.2382496,
+    "minlon": 76.8094219,
+    "maxlat": 43.2398118,
+    "maxlon": 76.8130561
+  },
+  "nodes": [
+    243883580,
+    5235680606,
+    4306331417,
+    14385112262,
+    14385112258,
+    13395229471,
+    4068152708,
+    4068152705,
+    14433242970,
+    299436326,
+    9963085987
+  ],
+  "geometry": [
+    { "lat": 43.2398118, "lon": 76.8130561 },
+    { "lat": 43.2397403, "lon": 76.8128626 },
+    { "lat": 43.2396652, "lon": 76.8126699 },
+    { "lat": 43.2394623, "lon": 76.8122133 },
+    { "lat": 43.2392471, "lon": 76.8117347 },
+    { "lat": 43.2389651, "lon": 76.8110807 },
+    { "lat": 43.2388007, "lon": 76.8107246 },
+    { "lat": 43.2385078, "lon": 76.8100195 },
+    { "lat": 43.2384662, "lon": 76.8099251 },
+    { "lat": 43.2383484, "lon": 76.8096578 },
+    { "lat": 43.2382496, "lon": 76.8094219 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lane",
+    "highway": "primary",
+    "int_ref": "AH5;AH60;E 40",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "ref": "KАZ06",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1087397080,
+  "bounds": {
+    "minlat": 43.2340142,
+    "minlon": 76.7999493,
+    "maxlat": 43.2380975,
+    "maxlon": 76.8094232
+  },
+  "nodes": [
+    243884102,
+    12407281331,
+    3191754749,
+    14424328670,
+    12235159976,
+    1238580000,
+    13000684192,
+    11243083500,
+    14385126813,
+    4418237801,
+    6769197788,
+    14433242934,
+    9963085989
+  ],
+  "geometry": [
+    { "lat": 43.2340142, "lon": 76.7999493 },
+    { "lat": 43.2343231, "lon": 76.8006593 },
+    { "lat": 43.2345204, "lon": 76.8010939 },
+    { "lat": 43.2345872, "lon": 76.8012655 },
+    { "lat": 43.2360442, "lon": 76.8046484 },
+    { "lat": 43.2361783, "lon": 76.8049594 },
+    { "lat": 43.2363307, "lon": 76.8053148 },
+    { "lat": 43.2365563, "lon": 76.8058215 },
+    { "lat": 43.2367644, "lon": 76.8063158 },
+    { "lat": 43.2372038, "lon": 76.8073203 },
+    { "lat": 43.2372479, "lon": 76.8074223 },
+    { "lat": 43.2377855, "lon": 76.8086885 },
+    { "lat": 43.2380975, "lon": 76.8094232 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lanw",
+    "highway": "primary",
+    "int_ref": "AH5;AH60;E 40",
+    "lanes": "6",
+    "lanes:bus": "1",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "ref": "KАZ06",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1180047961,
+  "bounds": {
+    "minlat": 43.2508017,
+    "minlon": 76.8518957,
+    "maxlat": 43.2510707,
+    "maxlon": 76.8530120
+  },
+  "nodes": [
+    260143805,
+    11088788645,
+    12795822347,
+    6501388744,
+    4847646630,
+    10960058852,
+    498723843
+  ],
+  "geometry": [
+    { "lat": 43.2510707, "lon": 76.8530120 },
+    { "lat": 43.2509847, "lon": 76.8526344 },
+    { "lat": 43.2509253, "lon": 76.8523623 },
+    { "lat": 43.2509212, "lon": 76.8523437 },
+    { "lat": 43.2508893, "lon": 76.8521993 },
+    { "lat": 43.2508318, "lon": 76.8520341 },
+    { "lat": 43.2508017, "lon": 76.8518957 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "5",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1183448511,
+  "bounds": {
+    "minlat": 43.2568488,
+    "minlon": 76.8652342,
+    "maxlat": 43.2582729,
+    "maxlon": 76.8703661
+  },
+  "nodes": [
+    10751763763,
+    260122065,
+    10751763784,
+    243878842,
+    6542277942,
+    243878840,
+    13957544481,
+    530287129,
+    5223741073,
+    5223741074,
+    12946981423,
+    11233340172,
+    9963093752
+  ],
+  "geometry": [
+    { "lat": 43.2582729, "lon": 76.8703661 },
+    { "lat": 43.2582503, "lon": 76.8701581 },
+    { "lat": 43.2582182, "lon": 76.8699677 },
+    { "lat": 43.2581140, "lon": 76.8693486 },
+    { "lat": 43.2580437, "lon": 76.8690046 },
+    { "lat": 43.2579855, "lon": 76.8687775 },
+    { "lat": 43.2578594, "lon": 76.8683548 },
+    { "lat": 43.2577388, "lon": 76.8679508 },
+    { "lat": 43.2575631, "lon": 76.8673577 },
+    { "lat": 43.2574255, "lon": 76.8669298 },
+    { "lat": 43.2570202, "lon": 76.8657440 },
+    { "lat": 43.2568780, "lon": 76.8653199 },
+    { "lat": 43.2568488, "lon": 76.8652342 }
+  ],
+  "tags": {
+    "alt_ref": "1",
+    "busway:right": "lane",
+    "highway": "primary",
+    "int_name": "Rayimbek avenue",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1183981714,
+  "bounds": {
+    "minlat": 43.2322665,
+    "minlon": 76.7869853,
+    "maxlat": 43.2325052,
+    "maxlon": 76.7892737
+  },
+  "nodes": [
+    4305895655,
+    1841991526,
+    1841991446,
+    5895730168
+  ],
+  "geometry": [
+    { "lat": 43.2325052, "lon": 76.7892737 },
+    { "lat": 43.2324654, "lon": 76.7888697 },
+    { "lat": 43.2323719, "lon": 76.7879842 },
+    { "lat": 43.2322665, "lon": 76.7869853 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "highway:category": "kz:1в;ru:1в",
+    "int_ref": "AH5;AH60;E 40",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes",
+    "ref": "KАZ06",
+    "smoothness": "intermediate",
+    "smoothness:date": "2019-05-04",
+    "source:smoothness": "https://travel.drom.ru/69126/",
+    "source:smoothness:2": "https://vse.kz/topic/490255-sostoianie-trass-kakovo-edinaia-tema-po-vsem-napr/page-167#entry34758944",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1184004398,
+  "bounds": {
+    "minlat": 43.2321829,
+    "minlon": 76.7874885,
+    "maxlat": 43.2323562,
+    "maxlon": 76.7893059
+  },
+  "nodes": [
+    10995095831,
+    11380590962,
+    11252147950,
+    1842585952,
+    4305895654
+  ],
+  "geometry": [
+    { "lat": 43.2321829, "lon": 76.7874885 },
+    { "lat": 43.2322301, "lon": 76.7880366 },
+    { "lat": 43.2322625, "lon": 76.7883290 },
+    { "lat": 43.2323221, "lon": 76.7889273 },
+    { "lat": 43.2323562, "lon": 76.7893059 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "highway:category": "kz:1в;ru:1в",
+    "int_ref": "AH5;AH60;E 40",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes",
+    "ref": "KАZ06",
+    "smoothness": "intermediate",
+    "smoothness:date": "2019-05-04",
+    "source:smoothness": "https://travel.drom.ru/69126/",
+    "source:smoothness:2": "https://vse.kz/topic/490255-sostoianie-trass-kakovo-edinaia-tema-po-vsem-napr/page-167#entry34758944",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1202328997,
+  "bounds": {
+    "minlat": 43.2702671,
+    "minlon": 76.9448080,
+    "maxlat": 43.2703371,
+    "maxlon": 76.9457186
+  },
+  "nodes": [
+    297124196,
+    11530177729,
+    2618249905
+  ],
+  "geometry": [
+    { "lat": 43.2702671, "lon": 76.9448080 },
+    { "lat": 43.2702971, "lon": 76.9451963 },
+    { "lat": 43.2703371, "lon": 76.9457186 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "cycleway:left": "no",
+    "cycleway:right": "no",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1207228856,
+  "bounds": {
+    "minlat": 43.2929443,
+    "minlon": 77.0188973,
+    "maxlat": 43.2930839,
+    "maxlon": 77.0194259
+  },
+  "nodes": [
+    11050393380,
+    14435382714,
+    14277458773,
+    10598854632
+  ],
+  "geometry": [
+    { "lat": 43.2930839, "lon": 77.0194259 },
+    { "lat": 43.2930675, "lon": 77.0193639 },
+    { "lat": 43.2930010, "lon": 77.0191119 },
+    { "lat": 43.2929443, "lon": 77.0188973 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек Батыр көшесі",
+    "name:en": "Raymbek Batyr street",
+    "name:kk": "Райымбек Батыр көшесі",
+    "name:ru": "улица Райымбек Батыра",
+    "old_name": "Талгарский тракт",
+    "old_ref": "P-17",
+    "old_ref1": "P-1",
+    "ref": "KZ05-09",
+    "surface": "asphalt",
+    "wikipedia": "ru:Талгарский тракт (Алма-Ата)"
+  }
+},
+{
+  "type": "way",
+  "id": 1222745101,
+  "bounds": {
+    "minlat": 43.2689395,
+    "minlon": 76.9239178,
+    "maxlat": 43.2689611,
+    "maxlon": 76.9241165
+  },
+  "nodes": [
+    498719211,
+    2267609150
+  ],
+  "geometry": [
+    { "lat": 43.2689611, "lon": 76.9241165 },
+    { "lat": 43.2689395, "lon": 76.9239178 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no",
+    "sidewalk:both": "separate"
+  }
+},
+{
+  "type": "way",
+  "id": 1222745279,
+  "bounds": {
+    "minlat": 43.2603209,
+    "minlon": 76.8900125,
+    "maxlat": 43.2634735,
+    "maxlon": 76.9000045
+  },
+  "nodes": [
+    2259715888,
+    498723866,
+    498723867,
+    11341351569,
+    2259716057,
+    243878261,
+    260544799,
+    2259716133,
+    2259716008,
+    14420608625,
+    13954379638,
+    260359962,
+    260544831,
+    260360005,
+    260544835,
+    14419393953,
+    530287144,
+    260359926
+  ],
+  "geometry": [
+    { "lat": 43.2634735, "lon": 76.9000045 },
+    { "lat": 43.2634467, "lon": 76.8997808 },
+    { "lat": 43.2634127, "lon": 76.8994449 },
+    { "lat": 43.2633737, "lon": 76.8990055 },
+    { "lat": 43.2633510, "lon": 76.8985490 },
+    { "lat": 43.2633310, "lon": 76.8983442 },
+    { "lat": 43.2632700, "lon": 76.8981529 },
+    { "lat": 43.2631116, "lon": 76.8977245 },
+    { "lat": 43.2630255, "lon": 76.8974913 },
+    { "lat": 43.2627224, "lon": 76.8966404 },
+    { "lat": 43.2624419, "lon": 76.8958529 },
+    { "lat": 43.2621904, "lon": 76.8951468 },
+    { "lat": 43.2614626, "lon": 76.8931600 },
+    { "lat": 43.2612652, "lon": 76.8926299 },
+    { "lat": 43.2607962, "lon": 76.8913712 },
+    { "lat": 43.2605706, "lon": 76.8907220 },
+    { "lat": 43.2604175, "lon": 76.8902816 },
+    { "lat": 43.2603209, "lon": 76.8900125 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1222746987,
+  "bounds": {
+    "minlat": 43.2716544,
+    "minlon": 76.9600874,
+    "maxlat": 43.2716866,
+    "maxlon": 76.9605264
+  },
+  "nodes": [
+    295841063,
+    11187625062
+  ],
+  "geometry": [
+    { "lat": 43.2716544, "lon": 76.9600874 },
+    { "lat": 43.2716866, "lon": 76.9605264 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица 4 Ташкентская",
+    "old_ref": "A 6",
+    "ref": "A-351",
+    "turn:lanes:backward": "through|through;right",
+    "turn:lanes:forward": "through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 1222746989,
+  "bounds": {
+    "minlat": 43.2715304,
+    "minlon": 76.9583985,
+    "maxlat": 43.2715911,
+    "maxlon": 76.9592245
+  },
+  "nodes": [
+    27519047,
+    11217256597
+  ],
+  "geometry": [
+    { "lat": 43.2715304, "lon": 76.9583985 },
+    { "lat": 43.2715911, "lon": 76.9592245 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица 4 Ташкентская",
+    "old_ref": "A 6",
+    "ref": "A-351",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "yes",
+    "turn:lanes:backward": "through|through;right",
+    "turn:lanes:forward": "through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 1222746990,
+  "bounds": {
+    "minlat": 43.2715911,
+    "minlon": 76.9592245,
+    "maxlat": 43.2716544,
+    "maxlon": 76.9600874
+  },
+  "nodes": [
+    11217256597,
+    295841063
+  ],
+  "geometry": [
+    { "lat": 43.2715911, "lon": 76.9592245 },
+    { "lat": 43.2716544, "lon": 76.9600874 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица 4 Ташкентская",
+    "old_ref": "A 6",
+    "ref": "A-351",
+    "sidewalk:left": "separate",
+    "sidewalk:right": "yes",
+    "turn:lanes:backward": "through|through;right",
+    "turn:lanes:forward": "through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 1222746991,
+  "bounds": {
+    "minlat": 43.2717069,
+    "minlon": 76.9607906,
+    "maxlat": 43.2717973,
+    "maxlon": 76.9621645
+  },
+  "nodes": [
+    27519049,
+    11187625059,
+    295841464
+  ],
+  "geometry": [
+    { "lat": 43.2717069, "lon": 76.9607906 },
+    { "lat": 43.2717229, "lon": 76.9610514 },
+    { "lat": 43.2717973, "lon": 76.9621645 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "turn:lanes:backward": "left;through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 1222746994,
+  "bounds": {
+    "minlat": 43.2717973,
+    "minlon": 76.9621645,
+    "maxlat": 43.2718730,
+    "maxlon": 76.9634771
+  },
+  "nodes": [
+    295841464,
+    10794766938,
+    292257615
+  ],
+  "geometry": [
+    { "lat": 43.2717973, "lon": 76.9621645 },
+    { "lat": 43.2718663, "lon": 76.9633603 },
+    { "lat": 43.2718730, "lon": 76.9634771 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "turn:lanes:backward": "left;through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 1222746996,
+  "bounds": {
+    "minlat": 43.2718730,
+    "minlon": 76.9634771,
+    "maxlat": 43.2719240,
+    "maxlon": 76.9642025
+  },
+  "nodes": [
+    292257615,
+    7503923803
+  ],
+  "geometry": [
+    { "lat": 43.2718730, "lon": 76.9634771 },
+    { "lat": 43.2719240, "lon": 76.9642025 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "turn:lanes:backward": "left;through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 1222746997,
+  "bounds": {
+    "minlat": 43.2719240,
+    "minlon": 76.9642025,
+    "maxlat": 43.2720654,
+    "maxlon": 76.9662138
+  },
+  "nodes": [
+    7503923803,
+    2187689369
+  ],
+  "geometry": [
+    { "lat": 43.2719240, "lon": 76.9642025 },
+    { "lat": 43.2720654, "lon": 76.9662138 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "alt_ref": "1",
+    "boundary": "administrative",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "turn:lanes:backward": "left;through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 1222746998,
+  "bounds": {
+    "minlat": 43.2720654,
+    "minlon": 76.9662138,
+    "maxlat": 43.2720746,
+    "maxlon": 76.9663500
+  },
+  "nodes": [
+    2187689369,
+    2467786966
+  ],
+  "geometry": [
+    { "lat": 43.2720654, "lon": 76.9662138 },
+    { "lat": 43.2720746, "lon": 76.9663500 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "turn:lanes:backward": "left;through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 1222746999,
+  "bounds": {
+    "minlat": 43.2720746,
+    "minlon": 76.9663500,
+    "maxlat": 43.2720833,
+    "maxlon": 76.9665660
+  },
+  "nodes": [
+    2467786966,
+    9998482971
+  ],
+  "geometry": [
+    { "lat": 43.2720746, "lon": 76.9663500 },
+    { "lat": 43.2720833, "lon": 76.9665660 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "turn:lanes:backward": "left;through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 1222748252,
+  "bounds": {
+    "minlat": 43.2499461,
+    "minlon": 76.8484927,
+    "maxlat": 43.2508017,
+    "maxlon": 76.8518957
+  },
+  "nodes": [
+    530287122,
+    260122059,
+    498723843
+  ],
+  "geometry": [
+    { "lat": 43.2499461, "lon": 76.8484927 },
+    { "lat": 43.2504443, "lon": 76.8505452 },
+    { "lat": 43.2508017, "lon": 76.8518957 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1222748253,
+  "bounds": {
+    "minlat": 43.2497250,
+    "minlon": 76.8476831,
+    "maxlat": 43.2497669,
+    "maxlon": 76.8478407
+  },
+  "nodes": [
+    6501452911,
+    662744556
+  ],
+  "geometry": [
+    { "lat": 43.2497250, "lon": 76.8476831 },
+    { "lat": 43.2497669, "lon": 76.8478407 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1222748254,
+  "bounds": {
+    "minlat": 43.2493366,
+    "minlon": 76.8461863,
+    "maxlat": 43.2497250,
+    "maxlon": 76.8476831
+  },
+  "nodes": [
+    2586949032,
+    6501452911
+  ],
+  "geometry": [
+    { "lat": 43.2493366, "lon": 76.8461863 },
+    { "lat": 43.2497250, "lon": 76.8476831 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1222748255,
+  "bounds": {
+    "minlat": 43.2490176,
+    "minlon": 76.8451725,
+    "maxlat": 43.2490435,
+    "maxlon": 76.8452361
+  },
+  "nodes": [
+    6501452914,
+    4030313804
+  ],
+  "geometry": [
+    { "lat": 43.2490176, "lon": 76.8451725 },
+    { "lat": 43.2490435, "lon": 76.8452361 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "highway": "primary",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1222748256,
+  "bounds": {
+    "minlat": 43.2482318,
+    "minlon": 76.8434003,
+    "maxlat": 43.2490176,
+    "maxlon": 76.8451725
+  },
+  "nodes": [
+    10244854385,
+    14415173926,
+    11942287235,
+    6501452914
+  ],
+  "geometry": [
+    { "lat": 43.2482318, "lon": 76.8434003 },
+    { "lat": 43.2482842, "lon": 76.8435202 },
+    { "lat": 43.2488969, "lon": 76.8448922 },
+    { "lat": 43.2490176, "lon": 76.8451725 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1222750943,
+  "bounds": {
+    "minlat": 43.2915348,
+    "minlon": 77.0135621,
+    "maxlat": 43.2920080,
+    "maxlon": 77.0153744
+  },
+  "nodes": [
+    10800542984,
+    1421685232,
+    14031653045,
+    4907130009
+  ],
+  "geometry": [
+    { "lat": 43.2920080, "lon": 77.0153744 },
+    { "lat": 43.2918459, "lon": 77.0147249 },
+    { "lat": 43.2917243, "lon": 77.0142727 },
+    { "lat": 43.2915348, "lon": 77.0135621 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек Батыр көшесі",
+    "name:en": "Raymbek Batyr street",
+    "name:kk": "Райымбек Батыр көшесі",
+    "name:ru": "улица Райымбек Батыра",
+    "old_name": "Талгарский тракт",
+    "old_ref": "P-17",
+    "old_ref1": "P-1",
+    "ref": "KZ05-09",
+    "surface": "asphalt",
+    "wikipedia": "ru:Талгарский тракт (Алма-Ата)"
+  }
+},
+{
+  "type": "way",
+  "id": 1222750944,
+  "bounds": {
+    "minlat": 43.2920080,
+    "minlon": 77.0153744,
+    "maxlat": 43.2920928,
+    "maxlon": 77.0157058
+  },
+  "nodes": [
+    11186011274,
+    10800542984
+  ],
+  "geometry": [
+    { "lat": 43.2920928, "lon": 77.0157058 },
+    { "lat": 43.2920080, "lon": 77.0153744 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек Батыр көшесі",
+    "name:en": "Raymbek Batyr street",
+    "name:kk": "Райымбек Батыр көшесі",
+    "name:ru": "улица Райымбек Батыра",
+    "old_name": "Талгарский тракт",
+    "old_ref": "P-17",
+    "old_ref1": "P-1",
+    "ref": "KZ05-09",
+    "surface": "asphalt",
+    "wikipedia": "ru:Талгарский тракт (Алма-Ата)"
+  }
+},
+{
+  "type": "way",
+  "id": 1222750945,
+  "bounds": {
+    "minlat": 43.2925777,
+    "minlon": 77.0175188,
+    "maxlat": 43.2928174,
+    "maxlon": 77.0184196
+  },
+  "nodes": [
+    11308992390,
+    14047993298,
+    6769227865
+  ],
+  "geometry": [
+    { "lat": 43.2928174, "lon": 77.0184196 },
+    { "lat": 43.2926589, "lon": 77.0178228 },
+    { "lat": 43.2925777, "lon": 77.0175188 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек Батыр көшесі",
+    "name:en": "Raymbek Batyr street",
+    "name:kk": "Райымбек Батыр көшесі",
+    "name:ru": "улица Райымбек Батыра",
+    "old_name": "Талгарский тракт",
+    "old_ref": "P-17",
+    "old_ref1": "P-1",
+    "ref": "KZ05-09",
+    "surface": "asphalt",
+    "wikipedia": "ru:Талгарский тракт (Алма-Ата)"
+  }
+},
+{
+  "type": "way",
+  "id": 1222750946,
+  "bounds": {
+    "minlat": 43.2928174,
+    "minlon": 77.0184196,
+    "maxlat": 43.2929443,
+    "maxlon": 77.0188973
+  },
+  "nodes": [
+    10598854632,
+    14277458757,
+    14374852601,
+    11308992390
+  ],
+  "geometry": [
+    { "lat": 43.2929443, "lon": 77.0188973 },
+    { "lat": 43.2928924, "lon": 77.0187019 },
+    { "lat": 43.2928320, "lon": 77.0184744 },
+    { "lat": 43.2928174, "lon": 77.0184196 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек Батыр көшесі",
+    "name:en": "Raymbek Batyr street",
+    "name:kk": "Райымбек Батыр көшесі",
+    "name:ru": "улица Райымбек Батыра",
+    "old_name": "Талгарский тракт",
+    "old_ref": "P-17",
+    "old_ref1": "P-1",
+    "ref": "KZ05-09",
+    "surface": "asphalt",
+    "wikipedia": "ru:Талгарский тракт (Алма-Ата)"
+  }
+},
+{
+  "type": "way",
+  "id": 1329197900,
+  "bounds": {
+    "minlat": 43.2716866,
+    "minlon": 76.9605264,
+    "maxlat": 43.2717069,
+    "maxlon": 76.9607906
+  },
+  "nodes": [
+    11187625062,
+    27519049
+  ],
+  "geometry": [
+    { "lat": 43.2716866, "lon": 76.9605264 },
+    { "lat": 43.2717069, "lon": 76.9607906 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица 4 Ташкентская",
+    "old_ref": "A 6",
+    "ref": "A-351",
+    "turn:lanes:backward": "through|through;right",
+    "turn:lanes:forward": "through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 1353304911,
+  "bounds": {
+    "minlat": 43.2710865,
+    "minlon": 76.9546474,
+    "maxlat": 43.2712769,
+    "maxlon": 76.9555517
+  },
+  "nodes": [
+    2186433291,
+    12402610083,
+    2186319264
+  ],
+  "geometry": [
+    { "lat": 43.2710865, "lon": 76.9546474 },
+    { "lat": 43.2712066, "lon": 76.9552589 },
+    { "lat": 43.2712769, "lon": 76.9555517 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "secondary",
+    "lanes": "3",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "oneway": "yes",
+    "turn:lanes:forward": "through|through|right"
+  }
+},
+{
+  "type": "way",
+  "id": 1436625438,
+  "bounds": {
+    "minlat": 43.2700059,
+    "minlon": 76.9413286,
+    "maxlat": 43.2701230,
+    "maxlon": 76.9430465
+  },
+  "nodes": [
+    11365570919,
+    10981953882,
+    260143795
+  ],
+  "geometry": [
+    { "lat": 43.2700059, "lon": 76.9413286 },
+    { "lat": 43.2701124, "lon": 76.9428911 },
+    { "lat": 43.2701230, "lon": 76.9430465 }
+  ],
+  "tags": {
+    "alt_ref": "1",
+    "bicycle": "yes",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes:forward": "through;left|through|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 1459204039,
+  "bounds": {
+    "minlat": 43.2696483,
+    "minlon": 76.9361438,
+    "maxlat": 43.2696581,
+    "maxlon": 76.9363720
+  },
+  "nodes": [
+    297447247,
+    13230020084
+  ],
+  "geometry": [
+    { "lat": 43.2696483, "lon": 76.9361438 },
+    { "lat": 43.2696581, "lon": 76.9363720 }
+  ],
+  "tags": {
+    "alt_ref": "1",
+    "bicycle": "yes",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "through;left|through|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452714,
+  "bounds": {
+    "minlat": 43.2646107,
+    "minlon": 76.9035881,
+    "maxlat": 43.2647606,
+    "maxlon": 76.9040891
+  },
+  "nodes": [
+    2259715794,
+    13660628103,
+    2259715973
+  ],
+  "geometry": [
+    { "lat": 43.2647606, "lon": 76.9040891 },
+    { "lat": 43.2647359, "lon": 76.9040053 },
+    { "lat": 43.2646107, "lon": 76.9035881 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "6",
+    "lanes:backward": "3",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452723,
+  "bounds": {
+    "minlat": 43.2634735,
+    "minlon": 76.9000045,
+    "maxlat": 43.2636198,
+    "maxlon": 76.9004203
+  },
+  "nodes": [
+    11083070462,
+    2259715888
+  ],
+  "geometry": [
+    { "lat": 43.2636198, "lon": 76.9004203 },
+    { "lat": 43.2634735, "lon": 76.9000045 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "6",
+    "lanes:backward": "3",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452724,
+  "bounds": {
+    "minlat": 43.2636198,
+    "minlon": 76.9004203,
+    "maxlat": 43.2637916,
+    "maxlon": 76.9009065
+  },
+  "nodes": [
+    6768846489,
+    11083070462
+  ],
+  "geometry": [
+    { "lat": 43.2637916, "lon": 76.9009065 },
+    { "lat": 43.2636198, "lon": 76.9004203 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "6",
+    "lanes:backward": "3",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452725,
+  "bounds": {
+    "minlat": 43.2637916,
+    "minlon": 76.9009065,
+    "maxlat": 43.2638089,
+    "maxlon": 76.9009574
+  },
+  "nodes": [
+    6286845081,
+    6768846489
+  ],
+  "geometry": [
+    { "lat": 43.2638089, "lon": 76.9009574 },
+    { "lat": 43.2637916, "lon": 76.9009065 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "6",
+    "lanes:backward": "3",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452731,
+  "bounds": {
+    "minlat": 43.2655211,
+    "minlon": 76.9078219,
+    "maxlat": 43.2660740,
+    "maxlon": 76.9105115
+  },
+  "nodes": [
+    13582393516,
+    2259716255,
+    2259716378,
+    2259715996,
+    13582393515,
+    2259715922
+  ],
+  "geometry": [
+    { "lat": 43.2655211, "lon": 76.9078219 },
+    { "lat": 43.2655913, "lon": 76.9083818 },
+    { "lat": 43.2657224, "lon": 76.9090424 },
+    { "lat": 43.2659221, "lon": 76.9099530 },
+    { "lat": 43.2660017, "lon": 76.9102622 },
+    { "lat": 43.2660740, "lon": 76.9105115 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452733,
+  "bounds": {
+    "minlat": 43.2647606,
+    "minlon": 76.9040891,
+    "maxlat": 43.2648327,
+    "maxlon": 76.9043536
+  },
+  "nodes": [
+    2259716112,
+    13660628114,
+    2259715794
+  ],
+  "geometry": [
+    { "lat": 43.2648327, "lon": 76.9043536 },
+    { "lat": 43.2647878, "lon": 76.9041882 },
+    { "lat": 43.2647606, "lon": 76.9040891 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "6",
+    "lanes:backward": "3",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452734,
+  "bounds": {
+    "minlat": 43.2648327,
+    "minlon": 76.9043536,
+    "maxlat": 43.2648516,
+    "maxlon": 76.9044191
+  },
+  "nodes": [
+    11901475210,
+    2259716112
+  ],
+  "geometry": [
+    { "lat": 43.2648516, "lon": 76.9044191 },
+    { "lat": 43.2648327, "lon": 76.9043536 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "6",
+    "lanes:backward": "3",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452735,
+  "bounds": {
+    "minlat": 43.2648516,
+    "minlon": 76.9044191,
+    "maxlat": 43.2649064,
+    "maxlon": 76.9046075
+  },
+  "nodes": [
+    2259715930,
+    11901475210
+  ],
+  "geometry": [
+    { "lat": 43.2649064, "lon": 76.9046075 },
+    { "lat": 43.2648516, "lon": 76.9044191 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "6",
+    "lanes:backward": "3",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452741,
+  "bounds": {
+    "minlat": 43.2652494,
+    "minlon": 76.9059302,
+    "maxlat": 43.2652675,
+    "maxlon": 76.9060312
+  },
+  "nodes": [
+    2259716214,
+    2259715792
+  ],
+  "geometry": [
+    { "lat": 43.2652675, "lon": 76.9060312 },
+    { "lat": 43.2652494, "lon": 76.9059302 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "6",
+    "lanes:backward": "3",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452742,
+  "bounds": {
+    "minlat": 43.2649064,
+    "minlon": 76.9046075,
+    "maxlat": 43.2652494,
+    "maxlon": 76.9059302
+  },
+  "nodes": [
+    2259715792,
+    2259715991,
+    2259715883,
+    2259715857,
+    2259716096,
+    2378088057,
+    2636547246,
+    2259715930
+  ],
+  "geometry": [
+    { "lat": 43.2652494, "lon": 76.9059302 },
+    { "lat": 43.2652319, "lon": 76.9058216 },
+    { "lat": 43.2652070, "lon": 76.9057070 },
+    { "lat": 43.2651868, "lon": 76.9056141 },
+    { "lat": 43.2651688, "lon": 76.9055308 },
+    { "lat": 43.2651148, "lon": 76.9053253 },
+    { "lat": 43.2650524, "lon": 76.9051295 },
+    { "lat": 43.2649064, "lon": 76.9046075 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "6",
+    "lanes:backward": "3",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452743,
+  "bounds": {
+    "minlat": 43.2652675,
+    "minlon": 76.9060312,
+    "maxlat": 43.2655211,
+    "maxlon": 76.9078219
+  },
+  "nodes": [
+    13582393516,
+    2259716091,
+    2259716214
+  ],
+  "geometry": [
+    { "lat": 43.2655211, "lon": 76.9078219 },
+    { "lat": 43.2654340, "lon": 76.9072457 },
+    { "lat": 43.2652675, "lon": 76.9060312 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "6",
+    "lanes:backward": "3",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452746,
+  "bounds": {
+    "minlat": 43.2664614,
+    "minlon": 76.9118115,
+    "maxlat": 43.2664921,
+    "maxlon": 76.9119002
+  },
+  "nodes": [
+    2259716155,
+    2259716208
+  ],
+  "geometry": [
+    { "lat": 43.2664921, "lon": 76.9119002 },
+    { "lat": 43.2664614, "lon": 76.9118115 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "8",
+    "lanes:backward": "4",
+    "lanes:forward": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452747,
+  "bounds": {
+    "minlat": 43.2664921,
+    "minlon": 76.9119002,
+    "maxlat": 43.2665820,
+    "maxlon": 76.9121596
+  },
+  "nodes": [
+    2259716260,
+    2259716155
+  ],
+  "geometry": [
+    { "lat": 43.2665820, "lon": 76.9121596 },
+    { "lat": 43.2664921, "lon": 76.9119002 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "8",
+    "lanes:backward": "4",
+    "lanes:forward": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452748,
+  "bounds": {
+    "minlat": 43.2660740,
+    "minlon": 76.9105115,
+    "maxlat": 43.2662032,
+    "maxlon": 76.9109891
+  },
+  "nodes": [
+    2259715989,
+    13582393524,
+    2259715922
+  ],
+  "geometry": [
+    { "lat": 43.2662032, "lon": 76.9109891 },
+    { "lat": 43.2661210, "lon": 76.9106865 },
+    { "lat": 43.2660740, "lon": 76.9105115 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "8",
+    "lanes:backward": "4",
+    "lanes:forward": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452750,
+  "bounds": {
+    "minlat": 43.2664593,
+    "minlon": 76.9118054,
+    "maxlat": 43.2664614,
+    "maxlon": 76.9118115
+  },
+  "nodes": [
+    2259716208,
+    13660628191
+  ],
+  "geometry": [
+    { "lat": 43.2664614, "lon": 76.9118115 },
+    { "lat": 43.2664593, "lon": 76.9118054 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "8",
+    "lanes:backward": "4",
+    "lanes:forward": "4",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452769,
+  "bounds": {
+    "minlat": 43.2675278,
+    "minlon": 76.9149430,
+    "maxlat": 43.2677423,
+    "maxlon": 76.9159430
+  },
+  "nodes": [
+    243877765,
+    2259716181
+  ],
+  "geometry": [
+    { "lat": 43.2677423, "lon": 76.9159430 },
+    { "lat": 43.2675278, "lon": 76.9149430 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452770,
+  "bounds": {
+    "minlat": 43.2677423,
+    "minlon": 76.9159430,
+    "maxlat": 43.2678927,
+    "maxlon": 76.9167650
+  },
+  "nodes": [
+    243877189,
+    14412350662,
+    13954379623,
+    243877765
+  ],
+  "geometry": [
+    { "lat": 43.2678927, "lon": 76.9167650 },
+    { "lat": 43.2678585, "lon": 76.9165781 },
+    { "lat": 43.2678130, "lon": 76.9163292 },
+    { "lat": 43.2677423, "lon": 76.9159430 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452772,
+  "bounds": {
+    "minlat": 43.2678927,
+    "minlon": 76.9167650,
+    "maxlat": 43.2679460,
+    "maxlon": 76.9170518
+  },
+  "nodes": [
+    297162023,
+    243877189
+  ],
+  "geometry": [
+    { "lat": 43.2679460, "lon": 76.9170518 },
+    { "lat": 43.2678927, "lon": 76.9167650 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452774,
+  "bounds": {
+    "minlat": 43.2679460,
+    "minlon": 76.9170518,
+    "maxlat": 43.2680631,
+    "maxlon": 76.9176589
+  },
+  "nodes": [
+    13333786959,
+    297162023
+  ],
+  "geometry": [
+    { "lat": 43.2680631, "lon": 76.9176589 },
+    { "lat": 43.2679460, "lon": 76.9170518 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452775,
+  "bounds": {
+    "minlat": 43.2680631,
+    "minlon": 76.9176589,
+    "maxlat": 43.2682448,
+    "maxlon": 76.9186503
+  },
+  "nodes": [
+    2267609079,
+    11901470156,
+    14437753041,
+    243877187,
+    13333786959
+  ],
+  "geometry": [
+    { "lat": 43.2682448, "lon": 76.9186503 },
+    { "lat": 43.2682184, "lon": 76.9185081 },
+    { "lat": 43.2681731, "lon": 76.9182641 },
+    { "lat": 43.2681334, "lon": 76.9180500 },
+    { "lat": 43.2680631, "lon": 76.9176589 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452776,
+  "bounds": {
+    "minlat": 43.2682448,
+    "minlon": 76.9186503,
+    "maxlat": 43.2682995,
+    "maxlon": 76.9189699
+  },
+  "nodes": [
+    6768801223,
+    13954379622,
+    2267609079
+  ],
+  "geometry": [
+    { "lat": 43.2682995, "lon": 76.9189699 },
+    { "lat": 43.2682593, "lon": 76.9187352 },
+    { "lat": 43.2682448, "lon": 76.9186503 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452777,
+  "bounds": {
+    "minlat": 43.2682995,
+    "minlon": 76.9189699,
+    "maxlat": 43.2683247,
+    "maxlon": 76.9191378
+  },
+  "nodes": [
+    11901470150,
+    6768801223
+  ],
+  "geometry": [
+    { "lat": 43.2683247, "lon": 76.9191378 },
+    { "lat": 43.2682995, "lon": 76.9189699 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452778,
+  "bounds": {
+    "minlat": 43.2683247,
+    "minlon": 76.9191378,
+    "maxlat": 43.2683678,
+    "maxlon": 76.9194242
+  },
+  "nodes": [
+    11862230782,
+    11901470150
+  ],
+  "geometry": [
+    { "lat": 43.2683678, "lon": 76.9194242 },
+    { "lat": 43.2683247, "lon": 76.9191378 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452779,
+  "bounds": {
+    "minlat": 43.2683678,
+    "minlon": 76.9194242,
+    "maxlat": 43.2684084,
+    "maxlon": 76.9196885
+  },
+  "nodes": [
+    11901470149,
+    11862230782
+  ],
+  "geometry": [
+    { "lat": 43.2684084, "lon": 76.9196885 },
+    { "lat": 43.2683678, "lon": 76.9194242 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452780,
+  "bounds": {
+    "minlat": 43.2684084,
+    "minlon": 76.9196885,
+    "maxlat": 43.2685449,
+    "maxlon": 76.9205713
+  },
+  "nodes": [
+    11862230778,
+    6209222679,
+    11901470149
+  ],
+  "geometry": [
+    { "lat": 43.2685449, "lon": 76.9205713 },
+    { "lat": 43.2684871, "lon": 76.9202081 },
+    { "lat": 43.2684084, "lon": 76.9196885 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452784,
+  "bounds": {
+    "minlat": 43.2685449,
+    "minlon": 76.9205713,
+    "maxlat": 43.2686391,
+    "maxlon": 76.9212769
+  },
+  "nodes": [
+    11365567587,
+    11862230778
+  ],
+  "geometry": [
+    { "lat": 43.2686391, "lon": 76.9212769 },
+    { "lat": 43.2685449, "lon": 76.9205713 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452785,
+  "bounds": {
+    "minlat": 43.2686391,
+    "minlon": 76.9212769,
+    "maxlat": 43.2687445,
+    "maxlon": 76.9221725
+  },
+  "nodes": [
+    2261287517,
+    14416277262,
+    11365567587
+  ],
+  "geometry": [
+    { "lat": 43.2687445, "lon": 76.9221725 },
+    { "lat": 43.2686689, "lon": 76.9215270 },
+    { "lat": 43.2686391, "lon": 76.9212769 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452786,
+  "bounds": {
+    "minlat": 43.2687445,
+    "minlon": 76.9221725,
+    "maxlat": 43.2687512,
+    "maxlon": 76.9222190
+  },
+  "nodes": [
+    11862230774,
+    2261287517
+  ],
+  "geometry": [
+    { "lat": 43.2687512, "lon": 76.9222190 },
+    { "lat": 43.2687445, "lon": 76.9221725 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452787,
+  "bounds": {
+    "minlat": 43.2687512,
+    "minlon": 76.9222190,
+    "maxlat": 43.2688271,
+    "maxlon": 76.9228301
+  },
+  "nodes": [
+    2267608601,
+    243877185,
+    11862230774
+  ],
+  "geometry": [
+    { "lat": 43.2688271, "lon": 76.9228301 },
+    { "lat": 43.2687982, "lon": 76.9225819 },
+    { "lat": 43.2687512, "lon": 76.9222190 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452798,
+  "bounds": {
+    "minlat": 43.2689611,
+    "minlon": 76.9241165,
+    "maxlat": 43.2690578,
+    "maxlon": 76.9251676
+  },
+  "nodes": [
+    243877183,
+    13954379621,
+    13660628361,
+    498719211
+  ],
+  "geometry": [
+    { "lat": 43.2690578, "lon": 76.9251676 },
+    { "lat": 43.2690422, "lon": 76.9249977 },
+    { "lat": 43.2689777, "lon": 76.9242973 },
+    { "lat": 43.2689611, "lon": 76.9241165 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no",
+    "sidewalk:both": "separate"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452799,
+  "bounds": {
+    "minlat": 43.2690578,
+    "minlon": 76.9251676,
+    "maxlat": 43.2690845,
+    "maxlon": 76.9255256
+  },
+  "nodes": [
+    6768826020,
+    243877183
+  ],
+  "geometry": [
+    { "lat": 43.2690845, "lon": 76.9255256 },
+    { "lat": 43.2690578, "lon": 76.9251676 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no",
+    "sidewalk:both": "separate"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452805,
+  "bounds": {
+    "minlat": 43.2690845,
+    "minlon": 76.9255256,
+    "maxlat": 43.2691400,
+    "maxlon": 76.9267041
+  },
+  "nodes": [
+    6209222678,
+    2261287523,
+    6768826020
+  ],
+  "geometry": [
+    { "lat": 43.2691400, "lon": 76.9267041 },
+    { "lat": 43.2691256, "lon": 76.9261011 },
+    { "lat": 43.2690845, "lon": 76.9255256 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no",
+    "sidewalk:both": "separate"
+  }
+},
+{
+  "type": "way",
+  "id": 1490452806,
+  "bounds": {
+    "minlat": 43.2691400,
+    "minlon": 76.9267041,
+    "maxlat": 43.2691616,
+    "maxlon": 76.9273466
+  },
+  "nodes": [
+    634245111,
+    6209222678
+  ],
+  "geometry": [
+    { "lat": 43.2691616, "lon": 76.9273466 },
+    { "lat": 43.2691400, "lon": 76.9267041 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no",
+    "sidewalk:both": "separate"
+  }
+},
+{
+  "type": "way",
+  "id": 1526118595,
+  "bounds": {
+    "minlat": 43.2331813,
+    "minlon": 76.7961196,
+    "maxlat": 43.2337856,
+    "maxlon": 76.7988747
+  },
+  "nodes": [
+    291171946,
+    14411091062,
+    4418237789,
+    243883995,
+    14411091054,
+    4418237474,
+    260570105
+  ],
+  "geometry": [
+    { "lat": 43.2337856, "lon": 76.7988747 },
+    { "lat": 43.2337191, "lon": 76.7986923 },
+    { "lat": 43.2336039, "lon": 76.7983762 },
+    { "lat": 43.2334489, "lon": 76.7977878 },
+    { "lat": 43.2334294, "lon": 76.7976907 },
+    { "lat": 43.2333112, "lon": 76.7971016 },
+    { "lat": 43.2331813, "lon": 76.7961196 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lanw",
+    "highway": "primary",
+    "int_ref": "AH5;AH60;E 40",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "ref": "KАZ06",
+    "smoothness": "intermediate",
+    "smoothness:date": "2019-05-04",
+    "source:smoothness": "https://travel.drom.ru/69126/",
+    "source:smoothness:2": "https://vse.kz/topic/490255-sostoianie-trass-kakovo-edinaia-tema-po-vsem-napr/page-167#entry34758944",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1544387827,
+  "bounds": {
+    "minlat": 43.2930839,
+    "minlon": 77.0194259,
+    "maxlat": 43.2933190,
+    "maxlon": 77.0203082
+  },
+  "nodes": [
+    11050393372,
+    11782365141,
+    14368061539,
+    11050393380
+  ],
+  "geometry": [
+    { "lat": 43.2933190, "lon": 77.0203082 },
+    { "lat": 43.2931630, "lon": 77.0197205 },
+    { "lat": 43.2931164, "lon": 77.0195470 },
+    { "lat": 43.2930839, "lon": 77.0194259 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек Батыр көшесі",
+    "name:en": "Raymbek Batyr street",
+    "name:kk": "Райымбек Батыр көшесі",
+    "name:ru": "улица Райымбек Батыра",
+    "old_name": "Талгарский тракт",
+    "old_ref": "P-17",
+    "old_ref1": "P-1",
+    "ref": "KZ05-09",
+    "surface": "asphalt",
+    "wikipedia": "ru:Талгарский тракт (Алма-Ата)"
+  }
+},
+{
+  "type": "way",
+  "id": 1556835375,
+  "bounds": {
+    "minlat": 43.2688271,
+    "minlon": 76.9228301,
+    "maxlat": 43.2689395,
+    "maxlon": 76.9239178
+  },
+  "nodes": [
+    2267609150,
+    3111325696,
+    11862230763,
+    2267608601
+  ],
+  "geometry": [
+    { "lat": 43.2689395, "lon": 76.9239178 },
+    { "lat": 43.2689047, "lon": 76.9235748 },
+    { "lat": 43.2688564, "lon": 76.9230771 },
+    { "lat": 43.2688271, "lon": 76.9228301 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1559279587,
+  "bounds": {
+    "minlat": 43.2638089,
+    "minlon": 76.9009574,
+    "maxlat": 43.2642474,
+    "maxlon": 76.9022852
+  },
+  "nodes": [
+    6768846492,
+    2259716019,
+    2259716385,
+    2259716109,
+    14424443999,
+    6286845081
+  ],
+  "geometry": [
+    { "lat": 43.2642474, "lon": 76.9022852 },
+    { "lat": 43.2641886, "lon": 76.9020805 },
+    { "lat": 43.2640788, "lon": 76.9017351 },
+    { "lat": 43.2639543, "lon": 76.9013750 },
+    { "lat": 43.2639212, "lon": 76.9012793 },
+    { "lat": 43.2638089, "lon": 76.9009574 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "6",
+    "lanes:backward": "3",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1559279828,
+  "bounds": {
+    "minlat": 43.2645483,
+    "minlon": 76.9033693,
+    "maxlat": 43.2646107,
+    "maxlon": 76.9035881
+  },
+  "nodes": [
+    2259715973,
+    11640391393
+  ],
+  "geometry": [
+    { "lat": 43.2646107, "lon": 76.9035881 },
+    { "lat": 43.2645483, "lon": 76.9033693 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "6",
+    "lanes:backward": "3",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1559279829,
+  "bounds": {
+    "minlat": 43.2642474,
+    "minlon": 76.9022852,
+    "maxlat": 43.2645483,
+    "maxlon": 76.9033693
+  },
+  "nodes": [
+    11640391393,
+    13954379633,
+    2259715990,
+    6768846492
+  ],
+  "geometry": [
+    { "lat": 43.2645483, "lon": 76.9033693 },
+    { "lat": 43.2643833, "lon": 76.9027740 },
+    { "lat": 43.2643149, "lon": 76.9025180 },
+    { "lat": 43.2642474, "lon": 76.9022852 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lane_markings": "yes",
+    "lanes": "6",
+    "lanes:backward": "3",
+    "lanes:forward": "3",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1573154540,
+  "bounds": {
+    "minlat": 43.2445466,
+    "minlon": 76.8330222,
+    "maxlat": 43.2450652,
+    "maxlon": 76.8350110
+  },
+  "nodes": [
+    296051047,
+    2586948928
+  ],
+  "geometry": [
+    { "lat": 43.2445466, "lon": 76.8330222 },
+    { "lat": 43.2450652, "lon": 76.8350110 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "6",
+    "layer": "0",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "ref": "A-2"
+  }
+},
+{
+  "type": "way",
+  "id": 1573154541,
+  "bounds": {
+    "minlat": 43.2447170,
+    "minlon": 76.8330854,
+    "maxlat": 43.2451942,
+    "maxlon": 76.8349553
+  },
+  "nodes": [
+    4418238105,
+    292229172
+  ],
+  "geometry": [
+    { "lat": 43.2451942, "lon": 76.8349553 },
+    { "lat": 43.2447170, "lon": 76.8330854 }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "alt_ref": "1",
+    "boundary": "administrative",
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "6",
+    "layer": "0",
+    "lit": "yes",
+    "name": "Райымбек даңғылы",
+    "name:en": "Raiymbek Avenue",
+    "name:kk": "Райымбек даңғылы",
+    "name:ru": "проспект Райымбека",
+    "old_name": "улица Ташкентская",
+    "old_ref": "M-39",
+    "oneway": "yes",
+    "ref": "A-2",
+    "surface": "asphalt"
+  }
+}
+
+  ]
+}
