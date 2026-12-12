@@ -1,0 +1,23 @@
+{
+ "gamma": 1.0,
+ "delta": 0.75,
+ "city_trips": 150000,
+ "zone_sigma": 0.35,
+ "day_sigma": 0.1,
+ "city_day_sigma": 0.04,
+ "nb_r": 6.0,
+ "growth": 0.08,
+ "seed": 7,
+ "shares": {
+  "home": 0.4,
+  "work": 0.22,
+  "edu": 0.05,
+  "retail": 0.11,
+  "food": 0.08,
+  "night": 0.04,
+  "airport": 0.03,
+  "rail": 0.02,
+  "metro": 0.02,
+  "leisure": 0.03
+ }
+}
