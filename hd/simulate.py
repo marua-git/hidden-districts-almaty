@@ -197,6 +197,7 @@ def holiday_factor(a: str, cal: pd.DataFrame) -> np.ndarray:
     """[D, 24]: особые дни — Новый год, Наурыз и т. п."""
     f = np.ones((len(cal), 24))
     for i, (date, name) in enumerate(zip(cal.date, cal.holiday)):
+        name = name if isinstance(name, str) else ''  # из CSV пустая строка читается как NaN
         if date.month == 1 and date.day == 1:
             f[i, 0:5] = {'night': 4.0, 'food': 2.5, 'home': 1.5}.get(a, 1.0)
             f[i, 5:15] *= 0.6
