@@ -8,3 +8,5 @@ mlflow.db
 mlartifacts/
 .pytest_cache/
 .ruff_cache/
+report/*.html
+presentation/*.html
