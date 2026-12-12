@@ -1,0 +1,8 @@
+[tool.ruff]
+line-length = 130
+
+[tool.ruff.lint]
+select = ["E", "F", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
