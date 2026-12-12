@@ -1,0 +1,12 @@
+.git
+.venv
+data
+notebooks
+results
+report
+presentation
+docs
+mlruns
+mlflow.db
+__pycache__
+*.ipynb

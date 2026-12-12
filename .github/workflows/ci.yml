@@ -1,0 +1,28 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  lint-test-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: install
+        run: pip install -r api/requirements.txt pytest==9.2.0 httpx==0.29.0 pandas==3.1.2 holidays==0.109 ruff==0.17.7
+      - name: lint
+        run: ruff check api tests hd scripts
+      - name: test
+        run: pytest -q tests
+      - name: docker build
+        run: docker build -t hidden-districts-almaty-api:${{ github.sha }} .
+      - name: smoke test container
+        run: |
+          docker run -d -p 8000:8000 --name api hidden-districts-almaty-api:${{ github.sha }}
+          for i in $(seq 1 20); do curl -sf http://localhost:8000/health && break; sleep 1; done
+          curl -sf -X POST http://localhost:8000/predict -H 'content-type: application/json' \
+            -d '{"weekday":[0,0,0,0,0,1,4,9,12,5,3,3,3,3,3,3,4,5,4,3,2,1,1,0],"weekend":[0,0,0,0,0,0,1,2,3,4,5,5,5,5,5,4,4,3,3,2,1,1,0,0]}'

@@ -61,7 +61,7 @@ def build_calendar(weather: dict) -> tuple[pd.DataFrame, dict]:
     d = pd.DataFrame(weather['daily'])
     d['date'] = pd.to_datetime(d.pop('time'))
     hol = kz_holidays(sorted(d.date.dt.year.unique()))
-    d['dow'] = d.date.dt.dayofweek
+    d['dow'] = d.date.dt.day_of_week
     d['holiday'] = d.date.map(hol).fillna('')
     d['is_holiday'] = d.holiday != ''
     d['daytype'] = np.where(d.is_holiday | (d.dow == 6), 'sunday', np.where(d.dow == 5, 'saturday', 'weekday'))
