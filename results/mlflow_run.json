@@ -1,0 +1,24 @@
+{
+ "run_id": "fd80f4e6fdfb4694aa70764d59450a08",
+ "experiment": "hidden-districts-almaty",
+ "model_file": "models/zone_type_v1.joblib",
+ "params": {
+  "k": "3",
+  "pca_components": "3",
+  "min_trips_year": "5000",
+  "window": "2025-12-01..2026-11-30",
+  "sim_gamma": "1.0",
+  "sim_delta": "0.75",
+  "sim_seed": "7"
+ },
+ "metrics": {
+  "silhouette": 0.4509252107189673,
+  "ari_bootstrap": 0.9487866099039832,
+  "ari_bootstrap_null": 0.5775041190921282,
+  "n_zones": 479.0
+ },
+ "tags": {
+  "model_version": "zone_type_v1",
+  "data": "synthetic demand on real Almaty OSM"
+ }
+}
