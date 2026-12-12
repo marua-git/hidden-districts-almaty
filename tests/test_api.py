@@ -5,7 +5,7 @@ import pandas as pd
 import pytest
 from fastapi.testclient import TestClient
 
-from api.main import NAMES, app
+from api.main import EXAMPLES, NAMES, app
 
 client = TestClient(app)
 
@@ -81,3 +81,15 @@ def test_real_zones_match_notebook():
         row = prof.loc[zone].values
         r = client.post('/predict', json={'weekday': list(row[:24]), 'weekend': list(row[24:])}).json()
         assert r['type_id'] == types.loc[zone, 'type']
+
+
+@pytest.mark.parametrize('key, expected', [('spalnye', 'спальные'), ('delovye', 'деловые'), ('vechernie', 'вечерние')])
+def test_docs_examples(key, expected):
+    # примеры, которые видит пользователь в /docs, должны давать заявленный тип
+    r = client.post('/predict', json=EXAMPLES[key]['value'])
+    assert r.status_code == 200
+    assert r.json()['type_name'].startswith(expected)
+
+
+def test_docs_error_example_rejected():
+    assert client.post('/predict', json=EXAMPLES['oshibka']['value']).status_code == 422

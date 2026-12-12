@@ -160,7 +160,7 @@ slide('Сервис и дрейф: автобусная полоса на про
 <table><tr><th>m (ушло в автобус)</th><th>PSI</th><th>порог 0,1</th><th>калибр. {n(S4['psi_threshold_calibrated'], 4)}</th><th>сменили тип</th></tr>
 {''.join(f"<tr><td>{pct(m)}</td><td>{n(r['PSI первые 8 недель (медиана)'], 4)}</td><td>{pct(r['тревога, учебный порог 0,1'])}</td><td>{pct(r['тревога, калибр. PSI'])}</td><td>{'—' if m == 0 else pct(S4['api_type_switch_share'][str(m)])}</td></tr>" for m, r in det.items())}
 </table></div>
-<div><div class="pipe">FastAPI /predict, /health · Pydantic → Docker · HEALTHCHECK → pytest (20) → GitHub Actions: ruff · test · build · smoke → MLflow run zone_type_v1 → откат через MODEL_PATH</div>
+<div><div class="pipe">FastAPI /predict, /health · Pydantic → Docker · HEALTHCHECK → pytest (24) → GitHub Actions: ruff · test · build · smoke → MLflow run zone_type_v1 → откат через MODEL_PATH</div>
 <ul class="small"><li>Учебный порог PSI 0,1 молчит всегда; калибровать на обычной изменчивости</li>
 <li>KS p &lt; 0,05 в {pct(S4['ks_p_significant_share_pre'])} окон без полосы: большая выборка — смотреть на размер эффекта</li>
 <li>Полоса — дрейф данных (смена типа — правильный ответ); для прогноза — и дрейф концепции на неделю</li></ul></div></div>""", 'Stage 4')

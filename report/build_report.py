@@ -186,7 +186,7 @@ Model Card — <i>model_card.md</i>.</p>
 
 <h2>6. Stage 4. Сервис и дрейф</h2>
 <p>FastAPI: <code>/predict</code> (24 + 24 числа → тип зоны, мягкие оценки по трём типам) и <code>/health</code>;
-Pydantic отклоняет не 24 значения, отрицательные, NaN и бесконечность. Docker-образ с HEALTHCHECK, 20 тестов pytest,
+Pydantic отклоняет не 24 значения, отрицательные, NaN и бесконечность. Docker-образ с HEALTHCHECK, 24 теста pytest,
 GitHub Actions: ruff → pytest → docker build → запуск контейнера и запросы. MLflow: run <code>zone_type_v1</code>
 (параметры, метрики, файл модели), выгрузка в <code>results/mlflow_run.json</code>; откат — через <code>MODEL_PATH</code> и
 версионированный образ (README).</p>

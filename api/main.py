@@ -9,7 +9,7 @@ from pathlib import Path
 
 import joblib
 import numpy as np
-from fastapi import FastAPI, Request
+from fastapi import Body, FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field, field_validator
@@ -45,6 +45,34 @@ class ZoneProfile(BaseModel):
         return v
 
 
+# Примеры для /docs: типичная зона каждого типа (ближайшая к центру типа в ноутбуке 01),
+# сколько из каждых 1000 выездов будней (выходных) приходится на каждый час. Масштаб не важен: API смотрит только на форму дня.
+EXAMPLES = {
+    'spalnye': {
+        'summary': 'Спальная зона (Турксибский район)',
+        'description': 'утренний пик в 8: отсюда уезжают на работу; ожидаемый ответ — «спальные»',
+        'value': {'weekday': [10, 6, 4, 4, 4, 9, 45, 135, 143, 72, 36, 37, 45, 46, 41, 39, 35, 43, 55, 56, 47, 41, 30, 17],
+                  'weekend': [17, 10, 7, 5, 6, 6, 13, 23, 40, 57, 73, 85, 86, 82, 76, 70, 64, 60, 58, 51, 37, 35, 22, 18]},
+    },
+    'delovye': {
+        'summary': 'Деловая зона (Жетысуский район)',
+        'description': 'вечерний пик в 18: отсюда уезжают с работы; ожидаемый ответ — «деловые»',
+        'value': {'weekday': [11, 7, 6, 5, 4, 6, 23, 53, 52, 36, 31, 35, 48, 58, 51, 41, 49, 101, 134, 105, 61, 38, 26, 19],
+                  'weekend': [22, 17, 13, 9, 6, 4, 8, 13, 21, 32, 49, 61, 83, 89, 90, 87, 84, 76, 61, 51, 41, 34, 27, 22]},
+    },
+    'vechernie': {
+        'summary': 'Вечерняя зона (Жетысуский район)',
+        'description': 'пик в 19 и ночной хвост: кафе и бары; ожидаемый ответ — «вечерние (кафе и бары)»',
+        'value': {'weekday': [31, 19, 15, 10, 6, 6, 24, 56, 53, 30, 25, 35, 44, 49, 49, 38, 39, 57, 77, 83, 77, 67, 59, 50],
+                  'weekend': [66, 47, 36, 22, 12, 3, 4, 9, 13, 21, 32, 39, 55, 62, 68, 70, 62, 63, 58, 52, 46, 55, 52, 51]},
+    },
+    'oshibka': {
+        'summary': 'Неверный вход: 23 числа и отрицательное значение → 422',
+        'description': 'проверка Pydantic: ровно 24 числа, конечные, неотрицательные',
+        'value': {'weekday': [1] * 22 + [-5], 'weekend': [1] * 24},
+    },
+}
+
 class Prediction(BaseModel):
     type_id: int
     type_name: str
@@ -64,7 +92,7 @@ def health():
 
 
 @app.post('/predict', response_model=Prediction)
-def predict(profile: ZoneProfile):
+def predict(profile: ZoneProfile = Body(..., openapi_examples=EXAMPLES)):
     z = bundle['pca'].transform(to_shares(profile))[:, :bundle['n_components']]
     dist = bundle['kmeans'].transform(z)[0]
     # мягкая оценка близости к каждому типу: exp(−d² / 2·медиана²), нормированная на 1

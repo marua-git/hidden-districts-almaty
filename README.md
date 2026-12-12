@@ -72,7 +72,7 @@ ML II, RK2, Project 1 (Urban Mobility). Marua Makpyr.
 |---|---|---|
 | FastAPI `/predict`, `/health`, Pydantic | профиль зоны (24 + 24 числа) → тип; отказ на NaN, inf, отрицательные, не 24 часа | [api/main.py](api/main.py) |
 | Dockerfile | образ сервиса с HEALTHCHECK | [Dockerfile](Dockerfile) |
-| ≥ 5 тестов pytest | 20 тестов: API, метрики, симулятор | [tests/](tests/) |
+| ≥ 5 тестов pytest | 24 теста: API (включая примеры из /docs), метрики, симулятор | [tests/](tests/) |
 | GitHub Actions | ruff, pytest, docker build, запуск контейнера и запросы | [ci.yml](.github/workflows/ci.yml) |
 | MLflow | run модели `zone_type_v1`: параметры, метрики, файл; выгрузка в `results/mlflow_run.json` | [04_drift](notebooks/04_drift.ipynb) §1 |
 | дрейф, PSI и KS | автобусная полоса на пр. Райымбека, m = 0…50% | 04 §2–4 |
